@@ -1,6 +1,6 @@
 {
  "app": "weightplan",
- "updatedAt": "2026-11-28T17:03:47.774Z",
+ "updatedAt": "2026-11-28T17:06:25.849Z",
  "docs": {
   "profile/days/2026-10-26": {
    "date": "2026-10-26",
@@ -2923,14 +2923,14 @@
     },
     {
      "id": "am76c4zj",
-     "label": "Reis mit gegrilltem Huhn und 3 EL dunkler Sojasoße",
-     "kcal": 730,
-     "protein": 58,
+     "label": "Reis mit gegrilltem Huhn, 3 EL dunkler Sojasoße und ½ EL Lao Gan Ma",
+     "kcal": 780,
+     "protein": 59,
      "photo": "photo:2dc4c5564387d3cc"
     }
    ],
    "dayType": "WE",
-   "updatedAt": "2026-11-28T17:03:47.774Z",
+   "updatedAt": "2026-11-28T17:06:25.849Z",
    "steps": {
     "9": 6700
    },
