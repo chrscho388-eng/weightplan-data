@@ -1,6 +1,6 @@
 {
  "app": "weightplan",
- "updatedAt": "2026-11-29T20:15:15.091Z",
+ "updatedAt": "2026-11-29T20:16:40.891Z",
  "docs": {
   "profile/days/2026-10-26": {
    "date": "2026-10-26",
@@ -5553,7 +5553,7 @@
     }
    ],
    "dayType": "WE",
-   "updatedAt": "2026-11-29T20:15:15.091Z",
+   "updatedAt": "2026-11-29T20:16:40.891Z",
    "weight": 88.75,
    "steps": {
     "0": 5000,
@@ -5569,17 +5569,17 @@
     "summary": "Seit dem Wiegen am Dienstag bist du von 89,7 auf 88,75 kg runter, also knapp 1 kg in 5 Tagen. Der Sprung am 24.11. war vor allem Wasser, gegenüber dem 17.11. (88,85) liegst du jetzt leicht darunter. Dein Spätestens-Ziel für den 01.12. (89,6 kg) hast du damit schon unterschritten.",
     "good": [
      "Im Schnitt 1.960 kcal von Dienstag bis Samstag, trotz Weihnachtsmarkt am Donnerstag mit 3.125 kcal.",
-     "Jeden Tag 10.000 bis 14.200 Schritte bei 9 % Steigung, am Freitag mit 19.000 Schritten das volle Tagesziel."
+     "Schrittziel von 15.500 an vier von fünf Tagen geschafft (bis zu 19.000 am Freitag), jeden Tag 6.000 bis 14.200 davon bei 9 % Steigung."
     ],
     "notice": [
      "Eiweiß lag an vier von fünf Tagen unter 120 g (91 bis 109 g); nur Dienstag passte mit 150 g.",
-     "Nur ein Tag hat die 18.000 Schritte erreicht, die anderen lagen zwischen 13.200 und 16.700.",
-     "Über zwei Wochen gesehen bewegt sich das Gewicht kaum (88,85 auf 88,75), weil Event-Tage wie heute mit 2.275 kcal und Alkohol viel vom Defizit wieder auffressen."
+     "Mittwoch blieb mit 13.200 Schritten als einziger Tag unter dem Ziel.",
+     "Über zwei Wochen gesehen bewegt sich das Gewicht kaum (88,85 auf 88,75), weil Event-Tage wie heute mit über 2.400 kcal und Alkohol viel vom Defizit wieder auffressen."
     ],
     "tips": [
      "Montag bis Dienstag ohne Event bei rund 1.900 kcal bleiben, damit der Wiegetag den Wasserpuffer vom Wochenende nicht mitnimmt.",
      "Pro Tag eine eiweißreiche Hauptmahlzeit mit 40 g+ einplanen (z. B. Huhn, Fisch, Tofu, Hüttenkäse), dann knackst du die 120 g ohne extra Shakes.",
-     "An den nächsten Home-Office-Tagen gezielt eine zweite Gehband-Runde für die 18.000 Schritte einbauen."
+     "Die 15.500 Schritte wie bisher halten und möglichst viel davon aufs Gehband mit Steigung legen."
     ],
     "at": "2026-11-29T20:15:15.091Z"
    }
