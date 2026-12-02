@@ -1,6 +1,6 @@
 {
  "app": "weightplan",
- "updatedAt": "2026-12-02T11:49:43.809Z",
+ "updatedAt": "2026-12-02T11:50:00.528Z",
  "docs": {
   "profile/days/2026-11-14": {
    "date": "2026-11-14",
@@ -6838,53 +6838,53 @@
     {
      "id": "i6def9k8",
      "label": "1¼ Lángos mit Sauerrahm und Käse, halbe Gulaschsuppe, 1 Scheibe Brot",
-     "kcal": 1450,
-     "protein": 49,
+     "kcal": 1470,
+     "protein": 47,
      "photo": "photo:84d515682d79e289",
      "seen": "Ein großer Lángos mit Sauerrahm und viel geriebenem Käse, dazu eine Schale Gulaschsuppe und Weißbrot. Gegessen laut Text 1¼ Lángos, die halbe Suppe und eine Scheibe Brot.",
      "parts": [
       {
-       "name": "Lángos frittiert (1,25 Stück)",
-       "grams": 280,
-       "kcal": 760,
+       "name": "Lángos-Teig frittiert",
+       "grams": 250,
+       "kcal": 750,
        "protein": 18
       },
       {
-       "name": "Schmand (Tejföl)",
-       "grams": 80,
-       "kcal": 160,
-       "protein": 3
+       "name": "Sauerrahm",
+       "grams": 75,
+       "kcal": 140,
+       "protein": 2
       },
       {
        "name": "Käse gerieben",
-       "grams": 65,
-       "kcal": 230,
-       "protein": 15
+       "grams": 90,
+       "kcal": 340,
+       "protein": 23
       },
       {
-       "name": "Gulaschsuppe (halbe Portion)",
+       "name": "Gulaschsuppe",
        "grams": 175,
-       "kcal": 140,
-       "protein": 8
+       "kcal": 120,
+       "protein": 0
       },
       {
-       "name": "Weißbrot (1 Scheibe)",
-       "grams": 65,
-       "kcal": 160,
-       "protein": 5
+       "name": "Weißbrot",
+       "grams": 50,
+       "kcal": 120,
+       "protein": 4
       }
      ],
      "nutr": {
-      "fat": 70,
-      "carbs": 150,
-      "sugar": 7,
-      "fiber": 6
+      "fat": 80,
+      "carbs": 145,
+      "sugar": 8,
+      "fiber": 7
      },
      "fb": "Sehr fett- und kalorienreich durch Frittiertes, Käse und Rahm, Eiweiß eher mäßig. Halte den Rest des Tages leicht und eiweißreich, etwa Skyr oder mageres Fleisch mit Gemüse."
     }
    ],
    "dayType": "Frei",
-   "updatedAt": "2026-12-02T11:49:43.809Z"
+   "updatedAt": "2026-12-02T11:50:00.528Z"
   },
   "profile/days/2026-11-03": {
    "date": "2026-11-03",
