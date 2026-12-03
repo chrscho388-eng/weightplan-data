@@ -2076,31 +2076,31 @@
     {
      "id": "sio2twm1",
      "label": "Lángos mit Sauerrahm und Käse",
-     "kcal": 850,
-     "protein": 25,
+     "kcal": 950,
+     "protein": 27,
      "parts": [
       {
        "name": "Lángos (frittierter Hefeteig)",
-       "grams": 200,
-       "kcal": 560,
-       "protein": 12
+       "grams": 220,
+       "kcal": 620,
+       "protein": 13
       },
       {
        "name": "Sauerrahm",
-       "grams": 60,
-       "kcal": 110,
+       "grams": 70,
+       "kcal": 130,
        "protein": 2
       },
       {
        "name": "geriebener Käse",
-       "grams": 45,
-       "kcal": 180,
-       "protein": 11
+       "grams": 50,
+       "kcal": 200,
+       "protein": 12
       }
      ],
      "nutr": {
-      "fat": 45,
-      "carbs": 85,
+      "fat": 50,
+      "carbs": 92,
       "sugar": 4,
       "fiber": 3
      },
@@ -2233,36 +2233,36 @@
     },
     {
      "id": "56i36gtw",
-     "label": "Kalbsgulasch mit Spätzle (Nockerl)",
-     "kcal": 550,
-     "protein": 45,
+     "label": "Kalbsgulasch mit Spätzle (Nockerl), halbe Portion",
+     "kcal": 450,
+     "protein": 23,
      "photo": "photo:8ce5aab525cfa827",
      "seen": "Gut gefüllter Teller Gulasch in Paprikasoße mit Sauerrahm, daneben eine große Portion Nockerl",
      "parts": [
       {
        "name": "Kalbfleisch geschmort",
-       "grams": 170,
-       "kcal": 290,
-       "protein": 38
+       "grams": 85,
+       "kcal": 145,
+       "protein": 19
       },
       {
        "name": "Paprikasoße mit Sauerrahm",
-       "grams": 150,
-       "kcal": 200,
-       "protein": 3
+       "grams": 75,
+       "kcal": 120,
+       "protein": 2
       },
       {
        "name": "Spätzle",
-       "grams": 200,
-       "kcal": 360,
-       "protein": 4
+       "grams": 100,
+       "kcal": 185,
+       "protein": 2
       }
      ],
      "nutr": {
-      "fat": 21,
-      "carbs": 49,
-      "sugar": 4,
-      "fiber": 3
+      "fat": 25,
+      "carbs": 30,
+      "sugar": 2,
+      "fiber": 2
      }
     },
     {
@@ -2294,7 +2294,7 @@
     }
    ],
    "dayType": "Frei",
-   "updatedAt": "2026-12-01T09:05:50.853Z",
+   "updatedAt": "2026-12-03T19:38:27.000Z",
    "steps": {
     "0": 15000
    },
@@ -5477,8 +5477,8 @@
     {
      "id": "dpcaeldm",
      "label": "Orecchiette mit Tomaten-Rahmsoße und Wurst, Kichererbsensalat",
-     "kcal": 1060,
-     "protein": 36,
+     "kcal": 1100,
+     "protein": 40,
      "photo": "photo:55e731c19e69b941",
      "seen": "Große Schüssel Orecchiette mit Tomaten-Rahmsoße, Wurststückchen, Chiliflocken, Parmesan und Rucola; kleines Glas Kichererbsensalat mit Kräutern",
      "parts": [
@@ -5511,10 +5511,16 @@
        "grams": 13,
        "kcal": 120,
        "protein": 0
+      },
+      {
+       "name": "Parmesan",
+       "grams": 10,
+       "kcal": 40,
+       "protein": 4
       }
      ],
      "nutr": {
-      "fat": 42,
+      "fat": 45,
       "carbs": 130,
       "sugar": 8,
       "fiber": 12
@@ -5579,7 +5585,7 @@
     }
    ],
    "dayType": "HO",
-   "updatedAt": "2026-12-03T16:00:45.865Z",
+   "updatedAt": "2026-12-03T19:38:27.000Z",
    "steps": {
     "0": 8000,
     "9": 10000
