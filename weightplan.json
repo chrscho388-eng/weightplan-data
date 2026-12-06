@@ -7090,22 +7090,22 @@
     {
      "id": "me2tjgdg",
      "label": "6 Bao mit Schweinefleischfüllung (je ca. 90 g)",
-     "kcal": 1000,
-     "protein": 42,
+     "kcal": 1250,
+     "protein": 50,
      "photo": "photo:edb976a3623ca233",
      "seen": "Auf dem Blech liegen 16 ungekochte, geformte Bao (Hefeteigtaschen), davon isst du 6. Auf dem Teller liegen gebratene, gefüllte Fladen (Pancakes, Schweinefleisch), von denen du 2 isst. Dazu gibt es ein Schälchen mit Soße (Lao Gan Ma) und Wein, 3 Gläser à ca. 150 ml.",
      "parts": [
       {
-       "name": "Hefeteig (Weizenmehl)",
+       "name": "Hefeteig (Weizenmehl, etwas Zucker/Öl)",
        "grams": 330,
-       "kcal": 640,
-       "protein": 20
+       "kcal": 790,
+       "protein": 24
       },
       {
        "name": "Schweinefleischfüllung (Hack, Öl, Gewürze)",
        "grams": 210,
-       "kcal": 360,
-       "protein": 22
+       "kcal": 460,
+       "protein": 26
       }
      ],
      "nutr": {
@@ -7152,13 +7152,13 @@
     {
      "id": "1i1cdapj",
      "label": "Lao Gan Ma Chiliöl-Soße (ca. 20 g)",
-     "kcal": 100,
+     "kcal": 125,
      "protein": 1,
      "parts": [
       {
        "name": "Lao Gan Ma Chiliöl-Soße",
        "grams": 20,
-       "kcal": 100,
+       "kcal": 125,
        "protein": 1
       }
      ],
@@ -7173,13 +7173,13 @@
     {
      "id": "x30d66w0",
      "label": "Wein, 3 Gläser (ca. 450 ml)",
-     "kcal": 340,
+     "kcal": 360,
      "protein": 0,
      "parts": [
       {
        "name": "Wein",
        "grams": 450,
-       "kcal": 340,
+       "kcal": 360,
        "protein": 0
       }
      ],
@@ -7193,7 +7193,7 @@
     }
    ],
    "dayType": "WE",
-   "updatedAt": "2026-12-06T17:00:37.701Z",
+   "updatedAt": "2026-12-06T17:01:17.000Z",
    "steps": {
     "9": 3000
    },
