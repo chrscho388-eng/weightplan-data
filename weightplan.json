@@ -2887,14 +2887,14 @@
     {
      "id": "dtpzabyb",
      "label": "2 Desperados (je 330 ml)",
-     "kcal": 330,
+     "kcal": 440,
      "protein": 2,
      "seen": "2 Flaschen Desperados (Bier mit Tequila-Aroma, je 330 ml, 5,9 % Vol.)",
      "parts": [
       {
        "name": "Desperados",
        "grams": 660,
-       "kcal": 330,
+       "kcal": 440,
        "protein": 2
       }
      ],
@@ -2910,7 +2910,7 @@
      "id": "alrhp2ax",
      "label": "JUIT Mac and Chicken",
      "kcal": 838,
-     "protein": 45,
+     "protein": 50,
      "reqAt": "2026-12-08T19:24:22.654Z",
      "photo": "photo:38689b9c9c08fe97",
      "seen": "JUIT-Packung Mac and Chicken, Nährwerttabelle: Portion 838 kcal, 40 g Fett, 69 g KH, 4,9 g Zucker, ca. 45 g Eiweiß",
@@ -2919,7 +2919,7 @@
        "name": "JUIT Mac and Chicken (ganze Portion, ca. 490 g)",
        "grams": 490,
        "kcal": 838,
-       "protein": 45
+       "protein": 50
       }
      ],
      "nutr": {
@@ -2931,7 +2931,7 @@
      "fb": "Werte direkt vom Etikett, gute Eiweißquelle. Recht fettig (40 g), dafür hast du heute dein Eiweiß deutlich aufgeholt."
     }
    ],
-   "updatedAt": "2026-12-08T19:37:31.209Z",
+   "updatedAt": "2026-12-08T19:37:55.000Z",
    "phoneSteps": 2421,
    "dayType": "HO",
    "weight": 87.95,
