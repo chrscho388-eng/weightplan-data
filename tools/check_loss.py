@@ -3,11 +3,23 @@
 Aufruf: python3 tools/check_loss.py   (vergleicht die Arbeitsdatei mit origin/main)
 Meldet Mahlzeiten (Tage), die im letzten gepushten Stand standen, jetzt fehlen und nicht in "removed" des Tages stehen,
 sowie Tage, deren updatedAt älter geworden ist. Rückgabe 1 bei Fund: dann NICHT pushen, Chris melden.
+
+Vorher stempelt es (ab App 3.87) jede geänderte Mahlzeit ("at") und jedes geänderte Tagesfeld (fAt), das noch den alten
+Stempel trägt, und speichert die Datei. Ohne Stempel würde die App eine Korrektur beim nächsten Abgleich überschreiben.
 """
-import json, subprocess, sys
+import json, os, subprocess, sys
+from datetime import datetime, timezone
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import photos
 
 old = json.loads(subprocess.run(["git", "show", "origin/main:weightplan.json"], capture_output=True, text=True, check=True).stdout)["docs"]
-new = json.load(open("weightplan.json", encoding="utf8"))["docs"]
+f = json.load(open("weightplan.json", encoding="utf8"))
+new = f["docs"]
+t = datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z")
+stamped = [k[13:] for k, d in new.items() if k.startswith("profile/days/") and photos.stamp_day(old.get(k), d, t)]
+if stamped:
+    json.dump(f, open("weightplan.json", "w"), ensure_ascii=False, indent=1)
+    print("gestempelt:", ", ".join(sorted(stamped)))
 bad = []
 for k, o in old.items():
     if not k.startswith("profile/days/"):

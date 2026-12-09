@@ -77,6 +77,7 @@ def list_requests(out):
 def apply(path):
     ans = json.load(open(path))
     f = json.load(open(FILE)); docs = f["docs"]; t = now()
+    before = json.loads(json.dumps(docs))  # für die Stempel je Mahlzeit/Feld (photos.stamp_day)
     for ref, e in ans.get("estimates", {}).items():
         day, mid = ref.split("|")
         d = docs.get("profile/days/" + day)
@@ -123,6 +124,8 @@ def apply(path):
         if wish: p["lastWish"] = wish[:300]
         docs["profile/plans/" + mon] = p
     f["updatedAt"] = t
+    for k, d in docs.items():
+        if k.startswith("profile/days/"): photos.stamp_day(before.get(k), d, t)
     json.dump(f, open(FILE, "w"), ensure_ascii=False, indent=1)
     print("ok")
 
