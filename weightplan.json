@@ -6115,9 +6115,9 @@
     {
      "id": "7yahn28m",
      "label": "Pasta mit Basilikum-Pesto (340 g) und Parmesan",
-     "kcal": 935,
-     "protein": 28,
-     "seen": "340 g fertige Pesto-Pasta aus 240 g trockener Pasta und Pesto (81 % des Rezepts: Basilikum, Pinienkerne, Parmigiano, Romano, Olivenöl, Butter, Knoblauch); Topf gesamt ca. 718 g, davon 47 % gegessen; dazu Parmesan obendrauf, Menge nicht genannt, ca. 20 g angenommen",
+     "kcal": 975,
+     "protein": 31,
+     "seen": "340 g fertige Pesto-Pasta aus 240 g trockener Pasta und Pesto (81 % des Rezepts: Basilikum, Pinienkerne, Parmigiano, Romano, Olivenöl, Butter, Knoblauch); Topf gesamt ca. 718 g, davon 47 % gegessen; dazu Parmesan obendrauf, ca. 30 g (Chris)",
      "parts": [
       {
        "name": "Pasta gekocht",
@@ -6132,24 +6132,24 @@
        "protein": 6
       },
       {
-       "name": "Parmesan obendrauf (geschätzt)",
-       "grams": 20,
-       "kcal": 80,
-       "protein": 7
+       "name": "Parmesan obendrauf",
+       "grams": 30,
+       "kcal": 120,
+       "protein": 10
       }
      ],
      "nutr": {
-      "fat": 47,
+      "fat": 50,
       "carbs": 98,
       "sugar": 3,
       "fiber": 4
      },
      "fb": "Selbstgemachtes Pesto ist lecker, aber durch Öl und Butter sehr kalorienreich. Beim nächsten Mal weniger Öl nehmen oder Hähnchen dazugeben, dann gibt es mehr Eiweiß pro Kalorie.",
-     "at": "2026-12-09T18:03:15.153Z"
+     "at": "2026-12-09T18:03:23.493Z"
     }
    ],
    "date": "2026-12-09",
-   "updatedAt": "2026-12-09T18:03:15.153Z",
+   "updatedAt": "2026-12-09T18:03:23.493Z",
    "fAt": {
     "phoneSteps": "2026-12-09T16:53:40.446Z",
     "steps": "2026-12-09T14:58:04.190Z",
