@@ -58,19 +58,19 @@ def _j(x):
 
 def stamp_day(prev, doc, t):
     """Wie stampDay in der App (ab 3.87): Mahlzeiten mit geändertem Inhalt bekommen "at" = t, andere Felder fAt[feld] = t.
-    Gestempelt wird nur, was sich geändert hat und noch den alten Stempel trägt (Übernommenes behält seinen Stempel).
+    Gestempelt wird, was sich geändert hat und keinen neueren Stempel trägt (Übernommenes behält seinen Stempel).
     Gibt True zurück, wenn etwas gestempelt wurde."""
     prev = prev or {}
     pm = {m.get("id"): m for m in prev.get("meals") or []}
     ch = False
     for m in doc.get("meals") or []:
         o = pm.get(m.get("id"))
-        if o is None or ((m.get("at") or "") == (o.get("at") or "") and _j({**m, "at": 0}) != _j({**o, "at": 0})):
+        if o is None or ((m.get("at") or "") <= (o.get("at") or "") and _j({**m, "at": 0}) != _j({**o, "at": 0})):
             if m.get("at") != t: m["at"] = t; ch = True
     fat = {**(prev.get("fAt") or {}), **(doc.get("fAt") or {})}
     for k in set(prev) | set(doc):
         if k in DAY_META or _j(prev.get(k)) == _j(doc.get(k)) and (k in prev) == (k in doc): continue
-        if (doc.get("fAt") or {}).get(k) and (doc.get("fAt") or {}).get(k) != (prev.get("fAt") or {}).get(k): continue
+        if ((doc.get("fAt") or {}).get(k) or "") > ((prev.get("fAt") or {}).get(k) or ""): continue
         fat[k] = t; ch = True
     if fat: doc["fAt"] = fat
     if ch and (doc.get("updatedAt") or "") < t: doc["updatedAt"] = t
