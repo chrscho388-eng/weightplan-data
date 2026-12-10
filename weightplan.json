@@ -3822,16 +3822,16 @@
     {
      "id": "deo7us7n",
      "label": "Spritz Veneziano",
-     "kcal": 160,
+     "kcal": 170,
      "protein": 0,
      "reqAt": "2026-12-10T20:41:45.758Z",
-     "at": "2026-12-10T21:00:45.401Z",
+     "at": "2026-12-10T21:01:10.820Z",
      "seen": "1 Veneziano (Aperol Spritz)",
      "parts": [
       {
        "name": "Spritz Veneziano (Aperol, Prosecco, Soda)",
        "grams": 250,
-       "kcal": 160,
+       "kcal": 170,
        "protein": 0
       }
      ],
@@ -3845,7 +3845,7 @@
     }
    ],
    "date": "2026-12-10",
-   "updatedAt": "2026-12-10T21:00:45.401Z",
+   "updatedAt": "2026-12-10T21:01:10.820Z",
    "fAt": {
     "dayType": "2026-12-10T06:35:03.266Z",
     "phoneSteps": "2026-12-10T20:46:37.839Z",
