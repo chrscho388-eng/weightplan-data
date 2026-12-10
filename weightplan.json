@@ -3707,11 +3707,11 @@
     {
      "id": "rf8pqxrr",
      "label": "Asia-Buffet (2 Teller, Suppe, Dessert)",
-     "kcal": 1950,
-     "protein": 69,
+     "kcal": 2050,
+     "protein": 74,
      "reqAt": "2026-12-10T17:36:04.303Z",
      "photo": "photo:1a567a24983ff9c3",
-     "at": "2026-12-10T20:37:53.162Z",
+     "at": "2026-12-10T20:41:07.975Z",
      "seen": "Zwei volle Teller vom Asia-Buffet (gebratene Nudeln, Reis, Ente, frittiertes Hähnchen süß-sauer, Garnelen im Teig, Brokkoli, Sprossen), eine Sauer-scharf-Suppe und ein Dessertteller mit 3 Sesambällchen, 2 gebackenen Bananen und Mango",
      "parts": [
       {
@@ -3740,21 +3740,21 @@
       },
       {
        "name": "Teller 2: Hähnchen süß-sauer, paniert",
-       "grams": 115,
-       "kcal": 290,
-       "protein": 12
+       "grams": 135,
+       "kcal": 340,
+       "protein": 14
       },
       {
        "name": "Teller 2: Garnelen/Fisch im Teigmantel",
-       "grams": 50,
-       "kcal": 140,
-       "protein": 5
+       "grams": 60,
+       "kcal": 165,
+       "protein": 6
       },
       {
        "name": "Teller 2: Fleisch in Soße",
-       "grams": 45,
-       "kcal": 100,
-       "protein": 8
+       "grams": 55,
+       "kcal": 125,
+       "protein": 10
       },
       {
        "name": "Teller 2: Brokkoli und Sojasprossen",
@@ -3788,7 +3788,7 @@
       }
      ],
      "nutr": {
-      "fat": 85,
+      "fat": 90,
       "carbs": 215,
       "sugar": 50,
       "fiber": 9
@@ -3797,7 +3797,7 @@
     }
    ],
    "date": "2026-12-10",
-   "updatedAt": "2026-12-10T20:37:53.162Z",
+   "updatedAt": "2026-12-10T20:41:07.975Z",
    "fAt": {
     "dayType": "2026-12-10T06:35:03.266Z",
     "phoneSteps": "2026-12-10T18:08:09.351Z",
