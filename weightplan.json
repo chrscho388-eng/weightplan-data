@@ -3707,59 +3707,59 @@
     {
      "id": "rf8pqxrr",
      "label": "Asia-Buffet (2 Teller, Suppe, Dessert)",
-     "kcal": 1815,
-     "protein": 68,
+     "kcal": 1950,
+     "protein": 69,
      "reqAt": "2026-12-10T17:36:04.303Z",
      "photo": "photo:1a567a24983ff9c3",
-     "at": "2026-12-10T19:39:49.850Z",
+     "at": "2026-12-10T20:37:53.162Z",
      "seen": "Zwei volle Teller vom Asia-Buffet (gebratene Nudeln, Reis, Ente, frittiertes Hähnchen süß-sauer, Garnelen im Teig, Brokkoli, Sprossen), eine Sauer-scharf-Suppe und ein Dessertteller mit 3 Sesambällchen, 2 gebackenen Bananen und Mango",
      "parts": [
       {
-       "name": "Gebratene Nudeln",
+       "name": "Teller 1: Gebratene Nudeln",
        "grams": 100,
-       "kcal": 175,
+       "kcal": 190,
        "protein": 5
       },
       {
-       "name": "Knusprige Ente",
+       "name": "Teller 1: Knusprige Ente",
        "grams": 60,
        "kcal": 200,
        "protein": 11
       },
       {
-       "name": "Gebratener Reis",
+       "name": "Teller 1: Gebratener Reis",
        "grams": 100,
-       "kcal": 175,
+       "kcal": 180,
        "protein": 4
       },
       {
-       "name": "Frittiertes Hähnchen/Fisch und Fleisch süß-sauer (Teller 1)",
+       "name": "Teller 1: Frittiertes Hähnchen süß-sauer",
        "grams": 70,
        "kcal": 180,
        "protein": 9
       },
       {
-       "name": "Hähnchen süß-sauer, paniert",
-       "grams": 110,
-       "kcal": 275,
+       "name": "Teller 2: Hähnchen süß-sauer, paniert",
+       "grams": 115,
+       "kcal": 290,
        "protein": 12
       },
       {
-       "name": "Garnelen im Teigmantel",
-       "grams": 45,
-       "kcal": 125,
+       "name": "Teller 2: Garnelen/Fisch im Teigmantel",
+       "grams": 50,
+       "kcal": 140,
        "protein": 5
       },
       {
-       "name": "Fleisch in Soße",
+       "name": "Teller 2: Fleisch in Soße",
        "grams": 45,
        "kcal": 100,
        "protein": 8
       },
       {
-       "name": "Brokkoli und Sojasprossen",
-       "grams": 130,
-       "kcal": 45,
+       "name": "Teller 2: Brokkoli und Sojasprossen",
+       "grams": 110,
+       "kcal": 40,
        "protein": 3
       },
       {
@@ -3769,16 +3769,16 @@
        "protein": 5
       },
       {
-       "name": "Sesambällchen (3 × 30 g)",
-       "grams": 90,
-       "kcal": 300,
+       "name": "Sesambällchen (3 × ca. 35 g)",
+       "grams": 105,
+       "kcal": 345,
        "protein": 5
       },
       {
-       "name": "Gebackene Banane (2 × ca. 22 g)",
-       "grams": 45,
-       "kcal": 115,
-       "protein": 1
+       "name": "Gebackene Banane (2 × ca. 35 g)",
+       "grams": 70,
+       "kcal": 160,
+       "protein": 2
       },
       {
        "name": "Mango",
@@ -3788,16 +3788,16 @@
       }
      ],
      "nutr": {
-      "fat": 80,
-      "carbs": 205,
-      "sugar": 45,
+      "fat": 85,
+      "carbs": 215,
+      "sugar": 50,
       "fiber": 9
      },
      "fb": "Normale Buffet-Portionen, aber viel Frittiertes und süße Soßen, dafür ordentlich Eiweiß. Morgen wieder leichter essen und viel bewegen, dann gleicht sich das schnell aus."
     }
    ],
    "date": "2026-12-10",
-   "updatedAt": "2026-12-10T19:39:49.850Z",
+   "updatedAt": "2026-12-10T20:37:53.162Z",
    "fAt": {
     "dayType": "2026-12-10T06:35:03.266Z",
     "phoneSteps": "2026-12-10T18:08:09.351Z",
