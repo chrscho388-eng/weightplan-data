@@ -7926,17 +7926,17 @@
     {
      "id": "bge3p698",
      "label": "Frittierte Shrimps, 250 g",
-     "kcal": 620,
-     "protein": 50,
+     "kcal": 650,
+     "protein": 52,
      "reqAt": "2026-12-11T17:38:25.865Z",
-     "at": "2026-12-11T17:50:01.397Z",
+     "at": "2026-12-11T17:50:27.306Z",
      "seen": "250 g frittierte Shrimps",
      "parts": [
       {
        "name": "Shrimps paniert, frittiert",
        "grams": 250,
-       "kcal": 620,
-       "protein": 50
+       "kcal": 650,
+       "protein": 52
       }
      ],
      "nutr": {
@@ -7949,7 +7949,7 @@
     }
    ],
    "date": "2026-12-11",
-   "updatedAt": "2026-12-11T17:50:01.397Z",
+   "updatedAt": "2026-12-11T17:50:27.306Z",
    "fAt": {
     "phoneSteps": "2026-12-11T17:37:39.817Z",
     "dayType": "2026-12-11T07:16:37.525Z",
