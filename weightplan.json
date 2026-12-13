@@ -1,6 +1,6 @@
 {
  "app": "weightplan",
- "updatedAt": "2026-12-13T21:02:17.097Z",
+ "updatedAt": "2026-12-13T21:06:24.000Z",
  "docs": {
   "profile/days/2026-11-14": {
    "dayType": "WE",
@@ -4600,7 +4600,7 @@
    "lastWish": "Heute HO, morgen ist feiertag, mittwoch in der firma, donnerstag und Freitag HO. Donnerstag ist eventtag, weihnachtsfeier mit freunden"
   },
   "profile/plans/2026-12-14": {
-   "updatedAt": "2026-12-13T21:02:17.097Z",
+   "updatedAt": "2026-12-13T21:06:24.000Z",
    "note": "Woche 8 (14.–20.12.), neu nach deinen Hinweisen: Mo und Do Home Office, Di, Mi und Fr Büro. Mo leichte Tofu-Gemüsepfanne. Do und Fr abends auswärts (als Schätzung eingeplant), Do mittags ein eiweißreicher Salat. Di Abendprogramm, darum Juit. Gekochte Gerichte neu gegenüber den letzten zwei Wochen. Kaffee wird automatisch eingetragen.",
    "days": [
     {
@@ -4610,11 +4610,11 @@
      "meals": [
       {
        "slot": "Abend",
-       "name": "Gemüsepfanne mit Tofu, Brokkoli, Edamame, Reis und Lao Gan Ma",
+       "name": "Gemüsepfanne mit Tofu, Brokkoli, Edamame, Reis und Ei",
        "cook": true,
-       "kcal": 1095,
-       "protein": 59,
-       "detail": "250 g Naturtofu fest, 80 g Edamame (TK, geschält), 150 g Brokkoli, 100 g Paprika, 80 g Karotte, 70 g Basmatireis (roh), 30 g Lao Gan Ma, 10 g Öl, 15 ml Sojasauce, 5 g Sesam",
+       "kcal": 1070,
+       "protein": 70,
+       "detail": "250 g Naturtofu fest, 80 g Edamame (TK, geschält), 150 g Brokkoli, 100 g Paprika, 80 g Karotte, 70 g Basmatireis (roh), 2 Eier, 10 g Öl, 15 ml Sojasauce, 5 g Sesam",
        "recipe": {
         "servings": "1 Portion (für 2 Personen Mengen verdoppeln)",
         "minutes": 25,
@@ -4673,9 +4673,9 @@
           "note": "geröstet"
          },
          {
-          "amount": "30 g",
-          "item": "Lao Gan Ma",
-          "note": "Chili-Öl mit Crispy Chili"
+          "amount": "2",
+          "item": "Eier",
+          "note": "Größe M"
          }
         ],
         "steps": [
@@ -4684,9 +4684,9 @@
          "Restliches Öl erhitzen, Karotte und Brokkoli 4 Minuten braten, Paprika und Edamame 3 Minuten mitbraten.",
          "Knoblauch und Ingwer kurz mitrösten, Tofu zurückgeben.",
          "Mit Sojasauce ablöschen, durchschwenken und mit Sesam bestreuen.",
-         "Mit Reis anrichten und Lao Gan Ma darüber geben."
+         "Eier in der Pfanne kurz als Spiegelei oder Rührei braten und mit dem Reis auf die Pfanne setzen."
         ],
-        "tip": "Lao Gan Ma ist sehr fettreich (30 g sind rund 180 kcal), lieber abwiegen statt aus dem Glas löffeln. Den Tofu vorher 10 Minuten pressen, dann wird er knuspriger."
+        "tip": "Mit flüssigem Eigelb schmeckt es besonders gut zum Reis. Den Tofu vorher 10 Minuten pressen, dann wird er knuspriger."
        }
       }
      ]
