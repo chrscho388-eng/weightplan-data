@@ -99,7 +99,8 @@ def apply(path):
         else:
             di, mi = pos[1:].split(":"); m = p["days"][int(di)]["meals"][int(mi)]
         r = dict(r); meal = r.pop("meal", None) or {}  # bei Rezeptänderung: Titel, Zutatenzeile und Werte mitziehen
-        for k in ("name", "detail", "kcal", "protein"):
+        if meal.get("detail") and meal["detail"] != m.get("detail"): m.pop("parts", None)  # alte kcal je Zutat passen nicht mehr
+        for k in ("name", "detail", "kcal", "protein", "parts"):
             if meal.get(k) not in (None, ""): m[k] = round(meal[k]) if k in ("kcal", "protein") else meal[k]
         m["recipe"] = r; m.pop("recipeRequested", None); m.pop("recipeChange", None); p["updatedAt"] = t
     for day, rv in ans.get("dayreports", {}).items():
