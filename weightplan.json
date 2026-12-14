@@ -3523,17 +3523,17 @@
     {
      "id": "kv8hsgjq",
      "label": "Tofu-Gemüsepfanne mit Erbsen, Reis und Ei, 500 g",
-     "kcal": 545,
-     "protein": 32,
+     "kcal": 595,
+     "protein": 36,
      "reqAt": "2026-12-14T13:06:09.189Z",
-     "at": "2026-12-14T13:07:38.757Z",
+     "at": "2026-12-14T13:13:22.805Z",
      "seen": "500 g von 1 Portion (gegart ca. 1.040 g, also knapp die Hälfte)",
      "parts": [
       {
-       "name": "Naturtofu fest",
+       "name": "Naturtofu fest (156 kcal/16 g je 100 g, Etikett)",
        "grams": 144,
-       "kcal": 175,
-       "protein": 19
+       "kcal": 225,
+       "protein": 23
       },
       {
        "name": "Brokkoli",
@@ -3600,7 +3600,7 @@
     }
    ],
    "date": "2026-12-14",
-   "updatedAt": "2026-12-14T13:07:38.757Z",
+   "updatedAt": "2026-12-14T13:13:22.805Z",
    "fAt": {
     "dayType": "2026-12-14T05:54:00.972Z",
     "phoneSteps": "2026-12-14T13:05:37.947Z",
