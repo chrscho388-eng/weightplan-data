@@ -1,6 +1,6 @@
 {
  "app": "weightplan",
- "updatedAt": "2026-12-14T12:03:37.419Z",
+ "updatedAt": "2026-12-14T12:35:50.798Z",
  "docs": {
   "profile/days/2026-11-14": {
    "dayType": "WE",
@@ -4658,7 +4658,7 @@
    "lastWish": "Heute HO, morgen ist feiertag, mittwoch in der firma, donnerstag und Freitag HO. Donnerstag ist eventtag, weihnachtsfeier mit freunden"
   },
   "profile/plans/2026-12-14": {
-   "updatedAt": "2026-12-14T12:03:35.941Z",
+   "updatedAt": "2026-12-14T12:35:50.798Z",
    "note": "Woche 8 (14.–20.12.), neu nach deinen Hinweisen: Mo und Do Home Office, Di, Mi und Fr Büro. Mo leichte Tofu-Gemüsepfanne. Do und Fr abends auswärts (als Schätzung eingeplant), Do mittags ein eiweißreicher Salat. Di Abendprogramm, darum Juit. Gekochte Gerichte neu gegenüber den letzten zwei Wochen. Kaffee wird automatisch eingetragen.",
    "days": [
     {
@@ -4667,159 +4667,170 @@
      "info": "Kaffee: 1 Cappuccino (95 kcal) wird automatisch eingetragen. Leichter Abend wie gewünscht.",
      "meals": [
       {
-       "slot": "Abend",
-       "name": "Gemüsepfanne mit Tofu, Brokkoli, Edamame, Reis und Ei",
        "cook": true,
-       "kcal": 1070,
-       "protein": 70,
-       "detail": "250 g Naturtofu fest, 80 g Edamame (TK, geschält), 150 g Brokkoli, 100 g Paprika, 80 g Karotte, 70 g Basmatireis (roh), 2 Eier, 10 g Öl, 15 ml Sojasauce, 5 g Sesam",
+       "detail": "600 g Naturtofu fest, 150 g Brokkoli, 100 g Erbsen (TK), 100 g Paprika, 80 g Karotte, 70 g Basmatireis (roh), 2 Eier, 14 g Öl, 15 ml Sojasauce, 2 EL Austernsoße",
+       "kcal": 1237,
+       "name": "Gemüsepfanne mit Tofu, Brokkoli, Erbsen, Reis, Ei und Austernsoße",
+       "protein": 78,
        "recipe": {
-        "servings": "1 Portion (für 2 Personen Mengen verdoppeln)",
-        "minutes": 25,
         "ingredients": [
          {
           "amount": "70 g",
           "item": "Basmatireis",
+          "kcal": 248,
           "note": "roh",
-          "kcal": 245,
           "protein": 5
          },
          {
-          "amount": "250 g",
+          "amount": "600 g",
           "item": "Naturtofu",
+          "kcal": 480,
           "note": "fest, trocken getupft, gewürfelt",
-          "kcal": 350,
-          "protein": 38
-         },
-         {
-          "amount": "80 g",
-          "item": "Edamame",
-          "note": "TK, geschält",
-          "kcal": 96,
-          "protein": 9
+          "protein": 48
          },
          {
           "amount": "150 g",
           "item": "Brokkoli",
-          "note": "kleine Röschen",
           "kcal": 51,
+          "note": "kleine Röschen",
           "protein": 4
          },
          {
           "amount": "100 g",
           "item": "Paprika",
+          "kcal": 31,
           "note": "in Streifen",
-          "kcal": 30,
           "protein": 1
          },
          {
           "amount": "80 g",
           "item": "Karotte",
-          "note": "in dünnen Scheiben",
           "kcal": 33,
+          "note": "in dünnen Scheiben",
           "protein": 1
          },
          {
-          "amount": "10 g",
+          "amount": "100 g",
+          "item": "Erbsen",
+          "kcal": 80,
+          "note": "TK",
+          "protein": 5
+         },
+         {
+          "amount": "14 g",
           "item": "Öl",
-          "kcal": 88,
+          "kcal": 124,
+          "note": "davon ca. 7 g für den Tofu, 7 g fürs Gemüse",
           "protein": 0
          },
          {
           "amount": "15 ml",
           "item": "Sojasauce",
           "kcal": 10,
-          "protein": 2
+          "protein": 1
+         },
+         {
+          "amount": "2 EL",
+          "item": "Austernsoße",
+          "kcal": 33,
+          "note": "ca. 30 g",
+          "protein": 1
          },
          {
           "amount": "1 Zehe",
           "item": "Knoblauch",
+          "kcal": 5,
           "note": "gepresst",
-          "kcal": 4,
           "protein": 0
          },
          {
           "amount": "1 TL",
           "item": "Ingwer",
-          "note": "gerieben",
           "kcal": 2,
+          "note": "gerieben",
           "protein": 0
-         },
-         {
-          "amount": "5 g",
-          "item": "Sesam",
-          "note": "geröstet",
-          "kcal": 30,
-          "protein": 1
          },
          {
           "amount": "2",
           "item": "Eier",
+          "kcal": 140,
           "note": "Größe M",
-          "kcal": 160,
-          "protein": 13
+          "protein": 12
          }
         ],
+        "minutes": 25,
+        "servings": "1 Portion (für 2 Personen Mengen verdoppeln)",
         "steps": [
          "Reis nach Packungsangabe kochen.",
-         "Tofu in der Hälfte des Öls rundum knusprig braten, herausnehmen.",
-         "Restliches Öl erhitzen, Karotte und Brokkoli 4 Minuten braten, Paprika und Edamame 3 Minuten mitbraten.",
+         "Tofu in der Hälfte des Öls (7 g) rundum knusprig braten, herausnehmen.",
+         "Restliches Öl (7 g) erhitzen, Karotte und Brokkoli 4 Minuten braten, danach Paprika und Erbsen 3 Minuten mitbraten.",
          "Knoblauch und Ingwer kurz mitrösten, Tofu zurückgeben.",
-         "Mit Sojasauce ablöschen, durchschwenken und mit Sesam bestreuen.",
-         "Eier in der Pfanne kurz als Spiegelei oder Rührei braten und mit dem Reis auf die Pfanne setzen."
+         "Sojasauce und Austernsoße dazugeben, kurz durchschwenken.",
+         "Eier in einer separaten Pfanne oder am Pfannenrand als Spiegelei oder Rührei braten und mit dem Reis zur Gemüsepfanne servieren."
         ],
-        "tip": "Mit flüssigem Eigelb schmeckt es besonders gut zum Reis. Den Tofu vorher 10 Minuten pressen, dann wird er knuspriger."
+        "tip": "Den Tofu vorher 10 Minuten pressen, dann wird er knuspriger. Austernsoße ist salzig, deshalb bei Bedarf weniger Sojasauce nehmen. Mit den Erbsen hat die Pfanne ca. 1.240 kcal und 78 g Eiweiß."
        },
+       "slot": "Abend",
        "parts": [
         {
-         "t": "250 g Naturtofu fest",
-         "kcal": 350,
-         "protein": 38
+         "kcal": 480,
+         "protein": 48,
+         "t": "600 g Naturtofu fest"
         },
         {
-         "t": "80 g Edamame (TK, geschält)",
-         "kcal": 96,
-         "protein": 9
-        },
-        {
-         "t": "150 g Brokkoli",
          "kcal": 51,
-         "protein": 4
+         "protein": 4,
+         "t": "150 g Brokkoli"
         },
         {
-         "t": "100 g Paprika",
-         "kcal": 30,
-         "protein": 1
+         "kcal": 31,
+         "protein": 1,
+         "t": "100 g Paprika"
         },
         {
-         "t": "80 g Karotte",
          "kcal": 33,
-         "protein": 1
+         "protein": 1,
+         "t": "80 g Karotte"
         },
         {
-         "t": "70 g Basmatireis (roh)",
-         "kcal": 245,
+         "t": "100 g Erbsen (TK)",
+         "kcal": 80,
          "protein": 5
         },
         {
-         "t": "2 Eier",
-         "kcal": 160,
-         "protein": 13
+         "kcal": 248,
+         "protein": 5,
+         "t": "70 g Basmatireis (roh)"
         },
         {
-         "t": "10 g Öl",
-         "kcal": 88,
-         "protein": 0
+         "kcal": 140,
+         "protein": 12,
+         "t": "2 Eier (Größe M)"
         },
         {
-         "t": "15 ml Sojasauce",
+         "kcal": 124,
+         "protein": 0,
+         "t": "14 g Öl"
+        },
+        {
          "kcal": 10,
-         "protein": 2
+         "protein": 1,
+         "t": "15 ml Sojasauce"
         },
         {
-         "t": "5 g Sesam",
-         "kcal": 30,
-         "protein": 1
+         "kcal": 33,
+         "protein": 1,
+         "t": "2 EL Austernsoße (ca. 30 g)"
+        },
+        {
+         "kcal": 5,
+         "protein": 0,
+         "t": "1 Zehe Knoblauch"
+        },
+        {
+         "kcal": 2,
+         "protein": 0,
+         "t": "1 TL Ingwer"
         }
        ]
       }
