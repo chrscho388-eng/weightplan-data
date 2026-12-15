@@ -4885,7 +4885,7 @@
    "lastWish": "Heute HO, morgen ist feiertag, mittwoch in der firma, donnerstag und Freitag HO. Donnerstag ist eventtag, weihnachtsfeier mit freunden"
   },
   "profile/plans/2026-12-14": {
-   "updatedAt": "2026-12-15T11:53:51.000Z",
+   "updatedAt": "2026-12-15T11:58:00.000Z",
    "note": "Woche 8 (14.–20.12.), neu nach deinen Hinweisen: Mo und Do Home Office, Di, Mi und Fr Büro. Mo leichte Tofu-Gemüsepfanne. Do und Fr abends auswärts (als Schätzung eingeplant), Do mittags ein eiweißreicher Salat. Di Abendprogramm, darum Juit. Gekochte Gerichte neu gegenüber den letzten zwei Wochen. Kaffee wird automatisch eingetragen. Kantine Mi und Fr nach dem Menü vom 14.–18.12. geplant.",
    "days": [
     {
@@ -5128,16 +5128,16 @@
      "meals": [
       {
        "slot": "Mittag (Kantine)",
-       "name": "Kantine: Rindsuppe, überbackener Schinkenauflauf, Salat, Joghurt",
-       "detail": "1 Teller Rindsuppe mit Einlage, kleine Portion überbackener Schinkenauflauf (ca. 300 g, Sauerrahm nur 1 EL), kleine Salatschüssel mit wenig Kernöl, Mandarinen-Pfirsich-Joghurt (8-cl-Glas). Eiweißreicher: Suppe ohne Einlage und dafür eine größere Portion Auflauf. Wilderer Pfandl wegen Pilzen meiden.",
-       "kcal": 1010,
-       "protein": 47,
+       "name": "Kantine: Gemüsesuppe, überbackener Schinkenauflauf, Salat, Joghurt",
+       "detail": "1 Teller vegetarische Gemüsesuppe mit Einlage, kleine Portion überbackener Schinkenauflauf (ca. 300 g, Sauerrahm nur 1 EL), kleine Salatschüssel mit wenig Kernöl, Mandarinen-Pfirsich-Joghurt (8-cl-Glas). Eiweißreicher: Suppe ohne Einlage und dafür eine größere Portion Auflauf. Wilderer Pfandl wegen Pilzen meiden.",
+       "kcal": 980,
+       "protein": 43,
        "cook": false,
        "parts": [
         {
-         "t": "Rindsuppe mit Einlage",
-         "kcal": 150,
-         "protein": 8
+         "t": "Vegetarische Gemüsesuppe mit Einlage",
+         "kcal": 120,
+         "protein": 4
         },
         {
          "t": "Überbackener Schinkenauflauf ca. 300 g",
@@ -5319,16 +5319,16 @@
      "meals": [
       {
        "slot": "Mittag (Kantine)",
-       "name": "Kantine: Rindsuppe und Backfisch mit Kartoffelsalat",
-       "detail": "1 Teller Rindsuppe mit Einlage, Backfisch (ca. 180 g) mit halber Portion Kartoffelsalat, Sauce Tartar weglassen oder nur 1 TL, kein Dessert wegen Essen am Abend. Leichtere Alternative: Rohkost-Teller mit Light-Joghurt und Parmesan.",
-       "kcal": 750,
-       "protein": 38,
+       "name": "Kantine: Gemüsesuppe und Backfisch mit Kartoffelsalat",
+       "detail": "1 Teller vegetarische Gemüsesuppe mit Einlage, Backfisch (ca. 180 g) mit halber Portion Kartoffelsalat, Sauce Tartar weglassen oder nur 1 TL, kein Dessert wegen Essen am Abend. Leichtere Alternative: Rohkost-Teller mit Light-Joghurt und Parmesan.",
+       "kcal": 720,
+       "protein": 34,
        "cook": false,
        "parts": [
         {
-         "t": "Rindsuppe mit Einlage",
-         "kcal": 150,
-         "protein": 8
+         "t": "Vegetarische Gemüsesuppe mit Einlage",
+         "kcal": 120,
+         "protein": 4
         },
         {
          "t": "Backfisch ca. 180 g",
