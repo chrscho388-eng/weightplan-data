@@ -1,6 +1,6 @@
 {
  "app": "weightplan",
- "updatedAt": "2026-12-15T06:43:11.236Z",
+ "updatedAt": "2026-12-15T06:44:44.832Z",
  "docs": {
   "profile/days/2026-11-14": {
    "dayType": "WE",
@@ -2951,7 +2951,6 @@
     "tip": "Bau heute in jede Hauptmahlzeit eine Eiweißquelle ein (z. B. Hähnchen, Eier, Hüttenkäse) und hol dir die fehlenden Schritte mit einer zusätzlichen Runde auf dem Gehband.",
     "at": "2026-12-09T09:00:51.180Z"
    },
-   "reviewRequested": true,
    "meals": [
     {
      "id": "coffee",
@@ -3053,9 +3052,29 @@
     }
    ],
    "date": "2026-12-08",
-   "updatedAt": "2026-12-15T06:43:09.533Z",
+   "updatedAt": "2026-12-15T06:44:44.832Z",
    "fAt": {
-    "reviewRequested": "2026-12-15T06:43:09.533Z"
+    "reviewRequested": "2026-12-15T06:44:44.832Z",
+    "review": "2026-12-15T06:44:44.832Z"
+   },
+   "review": {
+    "summary": "Starke Woche: Von 87,95 auf 86,55 kg, also 1,4 kg weniger, und damit schon unter deinem Spätestens-Ziel für den 22.12. (87,5 kg). Im Schnitt hast du ca. 1.810 kcal gegessen und rund 16.800 Schritte am Tag gemacht, das Eiweiß lag mit ca. 62 g pro Tag aber nur bei der Hälfte des Ziels.",
+    "good": [
+     "Gewicht über zwei Wochen von 88,75 auf 86,55 kg (−2,2 kg), das passt gut zu deinem Defizit, die Bilanz wirkt also realistisch geschätzt.",
+     "Gehband sehr konsequent: an vier Tagen 14.700 bis 18.000 Schritte, im Schnitt ca. 13.300 am Band plus Alltag.",
+     "Die zwei Event-Abende (Asia-Buffet Do, Shrimps und Bier Fr) hast du mit leichten Folgetagen ausgeglichen."
+    ],
+    "notice": [
+     "Eiweiß nur an einem Tag (Fr) nahe 120 g, Sa bis Mo nur 42 bis 47 g. Bei so großem Defizit steigt damit das Risiko, auch Muskeln zu verlieren.",
+     "Sa bis Mo nur ca. 900 bis 1.200 kcal. Das ist deutlich zu wenig für deinen Verbrauch und macht Heißhunger wahrscheinlicher.",
+     "Fast täglich Kekse oder Gebäck (Linzer Augen, Meringue, Erdnussbutterkekse), dazu Bier oder Desperados an drei Tagen. Das sind viele Kalorien ohne Eiweiß."
+    ],
+    "tips": [
+     "Jeden Tag eine feste Eiweiß-Basis von 40 bis 50 g einplanen (Skyr, Shake oder Joghurt), dann reicht die Hauptmahlzeit mit 40 bis 60 g für die 120 g.",
+     "Nicht unter ca. 1.500 kcal fallen: Lieber eine richtige Mahlzeit mehr essen als den Tag nur mit Snacks und einem Juit zu bestreiten.",
+     "Süßes auf ein festes kleines Stück am Tag begrenzen und vorher wiegen, statt aus der Dose zu naschen."
+    ],
+    "at": "2026-12-15T06:44:44.832Z"
    }
   },
   "profile/days/2026-11-13": {
