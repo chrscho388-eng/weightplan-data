@@ -3341,11 +3341,11 @@
     {
      "id": "lcfofjmz",
      "label": "Kantine: Linseneintopf mit Semmelknödel, Linsen-Quinoa-Salat, Brokkolicremesuppe mit Grießnockerl, Zitronenkuchen mit Vanillesoße",
-     "kcal": 1380,
+     "kcal": 1470,
      "protein": 49,
      "reqAt": "2026-12-15T11:49:19.379Z",
      "photo": "photo:57cacfe6f7fb09a5",
-     "at": "2026-12-15T11:52:31.892Z",
+     "at": "2026-12-15T11:53:02.770Z",
      "seen": "Teller Linseneintopf mit 150 g gebratenen Semmelknödel-Stücken, kleine Schüssel Linsen-Quinoa-Salat, Tasse Brokkolicremesuppe mit 2 Grießnockerl, kleines Stück Zitronenkuchen mit Vanillesoße",
      "parts": [
       {
@@ -3357,13 +3357,13 @@
       {
        "name": "Semmelknödel, gebraten",
        "grams": 150,
-       "kcal": 310,
+       "kcal": 360,
        "protein": 9
       },
       {
-       "name": "Linsen-Quinoa-Salat ohne Öl",
+       "name": "Linsen-Quinoa-Salat (Kantinen-Dressing)",
        "grams": 120,
-       "kcal": 150,
+       "kcal": 190,
        "protein": 7
       },
       {
@@ -3380,7 +3380,7 @@
       }
      ],
      "nutr": {
-      "fat": 55,
+      "fat": 65,
       "carbs": 160,
       "sugar": 30,
       "fiber": 25
@@ -3389,7 +3389,7 @@
     }
    ],
    "date": "2026-12-15",
-   "updatedAt": "2026-12-15T11:52:31.892Z",
+   "updatedAt": "2026-12-15T11:53:02.770Z",
    "fAt": {
     "phoneSteps": "2026-12-15T11:47:22.090Z",
     "dayType": "2026-12-15T05:20:47.059Z",
