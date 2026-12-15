@@ -1933,7 +1933,7 @@
      "kg": 79.5
     }
    ],
-   "estimateHints": "Kokosmilch ist immer normale Aroy-D (ca. 180 kcal pro 100 ml), nie light.\nNo-Gos: Gurken, Champignons (andere Pilze ok), rohe Zwiebeln, Rind (für Home Office Tage, da Freundin kein Rind isst), Blattsalat (anderer Salat ok). Immer Hühnchen statt Pute.\nAbendessen schnell und für zwei (mit Freundin). Home Office und Wochenende: kein Mittag, großes Abendessen. Bürotag: ,Kantine mittags (~800 kcal), kleines Abendessen (ab Woche 2 oft Juit, ≥35 g Eiweiß).\nDienstags und jeden zweiten Mittwoch Abendprogramm ohne Essen: an HO-Tagen Abendessen tagsüber vorbereiten, nach Bürotagen etwas Schnelles.\nGetränke: Wasser und zuckerfreier Sirup. Alkohol nur bei angekündigten Anlässen.\nKaffee: Cappuccino ca. 95 kcal und 5 g Eiweiß, an HO-Tagen und am Wochenende 1, an Bürotagen 3; wird automatisch eingetragen.",
+   "estimateHints": "Kokosmilch ist immer normale Aroy-D (ca. 180 kcal pro 100 ml), nie light.\nNo-Gos: Gurken, Champignons (andere Pilze ok), rohe Zwiebeln, Rind nur bei Gerichten zuhause (Freundin isst kein Rind; Chris isst Rind gern, in der Kantine und auswärts okay), Blattsalat (anderer Salat ok). Immer Hühnchen statt Pute.\nAbendessen schnell und für zwei (mit Freundin). Home Office und Wochenende: kein Mittag, großes Abendessen. Bürotag: ,Kantine mittags (~800 kcal), kleines Abendessen (ab Woche 2 oft Juit, ≥35 g Eiweiß).\nDienstags und jeden zweiten Mittwoch Abendprogramm ohne Essen: an HO-Tagen Abendessen tagsüber vorbereiten, nach Bürotagen etwas Schnelles.\nGetränke: Wasser und zuckerfreier Sirup. Alkohol nur bei angekündigten Anlässen.\nKaffee: Cappuccino ca. 95 kcal und 5 g Eiweiß, an HO-Tagen und am Wochenende 1, an Bürotagen 3; wird automatisch eingetragen.",
    "canteenHabits": "Suppe mit Einlage (z. B. Frittaten, Milchbrötchen), kleine Salatschüssel (meist Kartoffel- oder Käferbohnensalat mit etwas zusätzlichem Kernöl), Dessert: donnerstags meist eine kleine Portion Schmarren o. Ä., an den anderen Tagen eine Creme (z. B. Topfencreme, Panna cotta, Tiramisu) im kleinen 8-cl-Glas.",
    "coffee": {
     "byType": {
@@ -2085,7 +2085,7 @@
    },
    "stepFullDays": 5,
    "autoCalib": true,
-   "updatedAt": "2026-12-13T18:40:27.740Z"
+   "updatedAt": "2026-12-15T12:00:00.000Z"
   },
   "profile/days/2026-11-27": {
    "dayType": "HO",
