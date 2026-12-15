@@ -4885,8 +4885,8 @@
    "lastWish": "Heute HO, morgen ist feiertag, mittwoch in der firma, donnerstag und Freitag HO. Donnerstag ist eventtag, weihnachtsfeier mit freunden"
   },
   "profile/plans/2026-12-14": {
-   "updatedAt": "2026-12-14T12:47:55.000Z",
-   "note": "Woche 8 (14.–20.12.), neu nach deinen Hinweisen: Mo und Do Home Office, Di, Mi und Fr Büro. Mo leichte Tofu-Gemüsepfanne. Do und Fr abends auswärts (als Schätzung eingeplant), Do mittags ein eiweißreicher Salat. Di Abendprogramm, darum Juit. Gekochte Gerichte neu gegenüber den letzten zwei Wochen. Kaffee wird automatisch eingetragen.",
+   "updatedAt": "2026-12-15T11:53:51.000Z",
+   "note": "Woche 8 (14.–20.12.), neu nach deinen Hinweisen: Mo und Do Home Office, Di, Mi und Fr Büro. Mo leichte Tofu-Gemüsepfanne. Do und Fr abends auswärts (als Schätzung eingeplant), Do mittags ein eiweißreicher Salat. Di Abendprogramm, darum Juit. Gekochte Gerichte neu gegenüber den letzten zwei Wochen. Kaffee wird automatisch eingetragen. Kantine Mi und Fr nach dem Menü vom 14.–18.12. geplant.",
    "days": [
     {
      "date": "2026-12-14",
@@ -5078,16 +5078,37 @@
     {
      "date": "2026-12-15",
      "type": "Büro",
-     "info": "Kaffee: 3 kleine Firmen-Cappuccinos (143 kcal) werden automatisch eingetragen. Kein Frühstück im Büro. Abendprogramm, darum abends schnell Juit.",
+     "info": "Kaffee: 3 kleine Firmen-Cappuccinos (143 kcal) werden automatisch eingetragen. Kein Frühstück im Büro. Abendprogramm, darum abends schnell Juit. Mittags war die Kantine schon sehr reichhaltig, abends darum ein eiweißreiches Juit.",
      "meals": [
       {
        "slot": "Mittag (Kantine)",
-       "name": "Kantine (Platzhalter)",
-       "detail": "Suppe mit Einlage, kleine Salatschüssel, kleines Dessert – wird nach Menü-Upload genau geplant",
-       "kcal": 850,
-       "protein": 40,
+       "name": "Kantine: Linseneintopf, Semmelknödel, Suppe, Salat, Kuchen (gegessen)",
+       "detail": "Linseneintopf mit 150 g Semmelknödel, Linsen-Quinoa-Salat, Brokkolicremesuppe mit 2 Grießnockerl, Zitronenkuchen mit Vanillesoße (laut Foto-Eintrag)",
+       "kcal": 1380,
+       "protein": 49,
        "cook": false,
-       "parts": []
+       "parts": [
+        {
+         "t": "Linseneintopf mit 150 g Semmelknödel",
+         "kcal": 710,
+         "protein": 29
+        },
+        {
+         "t": "Linsen-Quinoa-Salat",
+         "kcal": 150,
+         "protein": 7
+        },
+        {
+         "t": "Brokkolicremesuppe mit 2 Grießnockerl",
+         "kcal": 270,
+         "protein": 8
+        },
+        {
+         "t": "Zitronenkuchen mit Vanillesoße",
+         "kcal": 250,
+         "protein": 5
+        }
+       ]
       },
       {
        "slot": "Abend",
@@ -5107,12 +5128,33 @@
      "meals": [
       {
        "slot": "Mittag (Kantine)",
-       "name": "Kantine (Platzhalter)",
-       "detail": "Suppe mit Einlage, kleine Salatschüssel, kleines Dessert – wird nach Menü-Upload genau geplant",
-       "kcal": 850,
-       "protein": 40,
+       "name": "Kantine: Rindsuppe, überbackener Schinkenauflauf, Salat, Joghurt",
+       "detail": "1 Teller Rindsuppe mit Einlage, kleine Portion überbackener Schinkenauflauf (ca. 300 g, Sauerrahm nur 1 EL), kleine Salatschüssel mit wenig Kernöl, Mandarinen-Pfirsich-Joghurt (8-cl-Glas). Eiweißreicher: Suppe ohne Einlage und dafür eine größere Portion Auflauf. Wilderer Pfandl wegen Pilzen meiden.",
+       "kcal": 1010,
+       "protein": 47,
        "cook": false,
-       "parts": []
+       "parts": [
+        {
+         "t": "Rindsuppe mit Einlage",
+         "kcal": 150,
+         "protein": 8
+        },
+        {
+         "t": "Überbackener Schinkenauflauf ca. 300 g",
+         "kcal": 600,
+         "protein": 30
+        },
+        {
+         "t": "Kleine Salatschüssel mit Kernöl",
+         "kcal": 150,
+         "protein": 5
+        },
+        {
+         "t": "Mandarinen-Pfirsich-Joghurt",
+         "kcal": 110,
+         "protein": 4
+        }
+       ]
       },
       {
        "slot": "Abend",
@@ -5277,12 +5319,28 @@
      "meals": [
       {
        "slot": "Mittag (Kantine)",
-       "name": "Kantine (Platzhalter)",
-       "detail": "Suppe mit Einlage, kleine Salatschüssel, kleines Dessert – wird nach Menü-Upload genau geplant",
-       "kcal": 850,
-       "protein": 40,
+       "name": "Kantine: Rindsuppe und Backfisch mit Kartoffelsalat",
+       "detail": "1 Teller Rindsuppe mit Einlage, Backfisch (ca. 180 g) mit halber Portion Kartoffelsalat, Sauce Tartar weglassen oder nur 1 TL, kein Dessert wegen Essen am Abend. Leichtere Alternative: Rohkost-Teller mit Light-Joghurt und Parmesan.",
+       "kcal": 750,
+       "protein": 38,
        "cook": false,
-       "parts": []
+       "parts": [
+        {
+         "t": "Rindsuppe mit Einlage",
+         "kcal": 150,
+         "protein": 8
+        },
+        {
+         "t": "Backfisch ca. 180 g",
+         "kcal": 420,
+         "protein": 27
+        },
+        {
+         "t": "Halbe Portion Kartoffelsalat",
+         "kcal": 180,
+         "protein": 3
+        }
+       ]
       },
       {
        "slot": "Abend",
