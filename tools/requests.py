@@ -26,9 +26,13 @@ now = lambda: datetime.now(timezone.utc).isoformat(timespec="milliseconds").repl
 def list_requests(out):
     docs = json.load(open(FILE))["docs"]
     os.makedirs(out, exist_ok=True)
-    res = {"estimates": [], "recipes": [], "plans": [], "reviews": [], "dayreports": []}
+    res = {"estimates": [], "recipes": [], "plans": [], "reviews": [], "dayreports": [], "qa": []}
     for k, d in docs.items():
         if k.startswith("profile/days/"):
+            for m in d.get("meals", []):  # ab 3.95: Antwort von Chris auf eine Rückfrage der QS (meal.qa), bearbeitet der QS-Thread
+                qa = m.get("qa") or {}
+                if qa.get("q") and qa.get("answer"):
+                    res["qa"].append({"day": k.rsplit("/", 1)[1], "id": m.get("id"), "label": m.get("label"), "q": qa["q"], "answer": qa["answer"]})
             if d.get("reviewRequested"):  # Wochenanalyse für die Woche, die an diesem Tag beginnt
                 res["reviews"].append({"ref": k.rsplit("/", 1)[1], "days": 7})
             if d.get("interimReviewRequested"):  # Zwischen-Review: Tage seit dem letzten Wiegetag bis zum Vortag, Gewicht dieses Tages als Endwert
