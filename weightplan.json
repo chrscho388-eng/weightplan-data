@@ -4104,16 +4104,16 @@
     {
      "id": "8zd6lzk6",
      "label": "1 alkoholfreies Bier (0,5 l)",
-     "kcal": 110,
+     "kcal": 115,
      "protein": 2,
      "reqAt": "2026-12-17T21:56:12.036Z",
-     "at": "2026-12-17T22:00:59.311Z",
+     "at": "2026-12-17T22:01:43.218Z",
      "seen": "1 alkoholfreies Bier, als 0,5 l angesetzt (ca. 22 kcal pro 100 ml)",
      "parts": [
       {
        "name": "Alkoholfreies Bier",
        "grams": 500,
-       "kcal": 110,
+       "kcal": 115,
        "protein": 2
       }
      ],
@@ -4127,7 +4127,7 @@
     }
    ],
    "date": "2026-12-17",
-   "updatedAt": "2026-12-17T22:00:59.311Z",
+   "updatedAt": "2026-12-17T22:01:43.218Z",
    "fAt": {
     "phoneSteps": "2026-12-17T21:55:52.869Z",
     "dayType": "2026-12-17T10:34:01.773Z"
