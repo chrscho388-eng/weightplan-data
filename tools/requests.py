@@ -26,9 +26,12 @@ now = lambda: datetime.now(timezone.utc).isoformat(timespec="milliseconds").repl
 def list_requests(out):
     docs = json.load(open(FILE))["docs"]
     os.makedirs(out, exist_ok=True)
-    res = {"estimates": [], "recipes": [], "plans": [], "reviews": [], "dayreports": [], "qa": []}
+    res = {"estimates": [], "recipes": [], "plans": [], "reviews": [], "dayreports": [], "qa": [], "wishes": []}
     for k, d in docs.items():
         if k.startswith("profile/days/"):
+            for w in d.get("wishes", []):  # ab 3.96: freier Änderungswunsch von Chris (day.wishes), Antwort siehe sync-ablauf.md Schritt 4
+                if w.get("status") == "open":
+                    res["wishes"].append({"day": k.rsplit("/", 1)[1], "id": w.get("id"), "text": w.get("text"), **({"question": w.get("reply"), "answer": w["answer"]} if w.get("answer") else {})})
             for m in d.get("meals", []):  # ab 3.95: Antwort von Chris auf eine Rückfrage der QS (meal.qa), bearbeitet der QS-Thread
                 qa = m.get("qa") or {}
                 if qa.get("q") and qa.get("answer"):
