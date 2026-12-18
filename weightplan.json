@@ -9723,10 +9723,51 @@
      "protein": 8,
      "auto": true,
      "at": "2026-12-18T05:17:11.219Z"
+    },
+    {
+     "id": "kornsp18",
+     "label": "Kornspitz mit Ei, Schinken & Käse (ca. 150 g)",
+     "kcal": 481,
+     "protein": 28,
+     "seen": "Kornspitz wie gestern, gleiche Größe (ca. 150 g gesamt), Abwandlung: 3 Scheiben Ei, halb so viel Käse wie gestern, dafür ein paar Schinkenblätter (Chris)",
+     "parts": [
+      {
+       "name": "Kornspitz",
+       "grams": 105,
+       "kcal": 285,
+       "protein": 10
+      },
+      {
+       "name": "Käse",
+       "grams": 22,
+       "kcal": 83,
+       "protein": 6
+      },
+      {
+       "name": "Ei (ca. 1 Ei, 3 Scheiben)",
+       "grams": 55,
+       "kcal": 80,
+       "protein": 7
+      },
+      {
+       "name": "Schinken (dünne Blätter)",
+       "grams": 30,
+       "kcal": 33,
+       "protein": 5
+      }
+     ],
+     "nutr": {
+      "fat": 14,
+      "carbs": 50,
+      "sugar": 2,
+      "fiber": 6
+     },
+     "fb": "Gegenüber gestern deutlich weniger Käse und Kalorien, dafür mehr Eiweiß. Mit dem Ei und dem Schinken liegst du heute näher am Eiweißziel. Eine Gemüse-Beilage passt gut dazu.",
+     "at": "2026-12-18T08:23:42.635Z"
     }
    ],
    "date": "2026-12-18",
-   "updatedAt": "2026-12-18T07:01:45.008Z",
+   "updatedAt": "2026-12-18T08:23:42.635Z",
    "fAt": {
     "phoneSteps": "2026-12-18T07:01:45.008Z",
     "dayType": "2026-12-18T05:17:11.219Z"
