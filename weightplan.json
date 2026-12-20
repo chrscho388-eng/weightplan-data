@@ -2976,16 +2976,15 @@
       "fiber": 1
      },
      "fb": "Das ist sehr fettreich und kalorienreich, dazu kaum Ballaststoffe, aber der Eiweißanteil ist ordentlich. Plane es als Hauptmahlzeit des Tages ein, nimm eher ein halbe Portion Fleisch und ergänze Pak Choi oder anderes Gemüse, dann bleibt mehr Budget für den Rest.",
-     "at": "2026-12-20T12:58:30.071Z",
+     "at": "2026-12-20T12:58:55.583Z",
      "qa": {
-      "note": "1.128 → 1.235 kcal: knuspriger Schweinebauch (Siu Yuk) hat gegart etwa 480 kcal/100 g, nicht 430. Für 217 g sind das 1.040 statt 933 kcal. Klebreis passt.",
-      "q": "Sind die 217 g ohne Knochen und Abfall gewogen?",
-      "at": "2026-12-20T12:58:29.000Z"
+      "note": "Nach deiner Antwort „217 g gegessen“: Gewicht passt, es bleibt bei 1.235 kcal (Schweinebauch 480 kcal/100 g).",
+      "at": "2026-12-20T12:58:55.000Z"
      }
     }
    ],
    "date": "2026-12-20",
-   "updatedAt": "2026-12-20T12:58:30.071Z",
+   "updatedAt": "2026-12-20T12:58:55.583Z",
    "fAt": {
     "phoneSteps": "2026-12-20T12:56:51.714Z",
     "dayType": "2026-12-19T23:46:29.998Z"
