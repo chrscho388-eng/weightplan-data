@@ -7582,10 +7582,10 @@
     {
      "id": "k2lfx1m5",
      "label": "Bernerwürstel (ca. 130 g) mit Gröstl (ca. 250 g), Pommes (ca. 150 g) und rosa Soße (ca. 50 g)",
-     "kcal": 1375,
+     "kcal": 1330,
      "protein": 37,
-     "photo": "photo:4fab01aebb396c2b",
-     "seen": "Auf dem Teller liegen eine Bernerwürstel (Wurst im Speckmantel), gebratene Kartoffeln mit Fleischstückchen (Tiroler Gröstl), eine Portion Pommes und ein rosa Dip. Dazu gibt es ein Glasschälchen mit Krautsalat, Roter Bete bzw. Kartoffeln, Kürbiskernen und Öl. Die Portion ist eine typische, eher große Kantinenportion.",
+     "photo": "photo:c00f0b2dcfbbe46f",
+     "seen": "Auf dem Teller liegen eine Bernerwürstel (Wurst im Speckmantel), gebratene Kartoffeln mit Fleischstückchen (Tiroler Gröstl), eine Portion Pommes und ein rosa Dip. Dazu gibt es ein Glasschälchen mit Krautsalat, Roter Bete bzw. Kartoffeln, Kürbiskernen und Öl. Die Portion ist eine typische, eher große Kantinenportion. Foto vom Hauptteller (Chris): Gröstl ca. 270 g, Pommes ca. 110 g, rosa Soße ca. 70 g, Würstel ca. 130 g.",
      "parts": [
       {
        "name": "Bernerwürstel (Wurst mit Speck und Käse)",
@@ -7595,20 +7595,20 @@
       },
       {
        "name": "Gröstl (Bratkartoffeln mit Fleisch)",
-       "grams": 250,
-       "kcal": 410,
-       "protein": 15
+       "grams": 270,
+       "kcal": 445,
+       "protein": 16
       },
       {
        "name": "Pommes frites",
-       "grams": 150,
-       "kcal": 420,
-       "protein": 4
+       "grams": 110,
+       "kcal": 310,
+       "protein": 3
       },
       {
        "name": "Rosa Soße (Joghurt-/Mayo-Basis)",
-       "grams": 50,
-       "kcal": 125,
+       "grams": 70,
+       "kcal": 155,
        "protein": 2
       }
      ],
@@ -7619,11 +7619,15 @@
       "fiber": 8
      },
      "fb": "Das ist ein sehr deftiges, fettreiches Gericht mit viel Energie, aber nur mäßig Eiweiß, es deckt etwa die Hälfte des Tagesbudgets ab. Für den Rest des Tages: Setz abends auf eine leichte, eiweißreiche Mahlzeit, um das Eiweißziel von 120 g zu erreichen.",
-     "at": "2026-12-21T11:01:11.135Z",
+     "at": "2026-12-21T11:02:20.967Z",
      "qa": {
-      "note": "1.130 → 1375 kcal: Pommes 150 g aus der Fritteuse haben etwa 280 kcal/100 g, also 420 statt 270. Gröstl mit Bratfett 410 statt 350, rosa Soße (Mayo-Basis, 50 g) 125 statt 90. Bernerwürstel (420 kcal) passt. Vom Hauptteller liegt kein Foto in der App, nur vom Krautsalat; die Schätzung beruht auf der Beschreibung.",
-      "at": "2026-12-21T11:01:11.000Z"
-     }
+      "note": "Mit dem Foto vom Hauptteller neu gerechnet: 1330 kcal (vorher 1.375). Gröstl ca. 270 g (445 kcal), Pommes nur ca. 110 g (310 kcal), große Portion rosa Soße ca. 70 g (155 kcal), Bernerwürstel 420 kcal.",
+      "at": "2026-12-21T11:02:20.000Z"
+     },
+     "photos": [
+      "photo:c00f0b2dcfbbe46f",
+      "photo:4fab01aebb396c2b"
+     ]
     },
     {
      "id": "ukofv7uo",
@@ -7668,7 +7672,7 @@
     }
    ],
    "date": "2026-12-21",
-   "updatedAt": "2026-12-21T11:01:11.135Z",
+   "updatedAt": "2026-12-21T11:02:20.967Z",
    "fAt": {
     "phoneSteps": "2026-12-21T10:39:18.417Z",
     "dayType": "2026-12-21T05:20:39.895Z",
