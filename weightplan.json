@@ -4969,43 +4969,53 @@
     },
     {
      "id": "h9korqqn",
-     "label": "Pad Prik Khing mit Reis (normale Portion)",
-     "kcal": 575,
+     "label": "Pad Prik Khing mit Rindfleisch und Reis (normale Portion)",
+     "kcal": 715,
      "protein": 36,
      "reqAt": "2026-12-22T12:02:06.100Z",
-     "at": "2026-12-22T12:44:33.686Z",
-     "seen": "Pad Prik Khing mit Reis, normale Restaurantportion (Angabe). Sorte nicht angegeben, Hähnchen als Mittelwert angenommen.",
+     "at": "2026-12-22T12:45:25.615Z",
+     "seen": "Pad Prik Khing mit Rindfleisch und Reis, normale Restaurantportion (Angabe, Rind laut Chris).",
      "parts": [
       {
        "name": "Reis, gekocht",
-       "grams": 200,
-       "kcal": 260,
-       "protein": 5
+       "grams": 250,
+       "kcal": 325,
+       "protein": 6
       },
       {
-       "name": "Pad Prik Khing mit Hähnchen und Öl",
-       "grams": 150,
-       "kcal": 300,
-       "protein": 30
+       "name": "Rindfleisch, in Streifen gebraten",
+       "grams": 100,
+       "kcal": 220,
+       "protein": 26
+      },
+      {
+       "name": "Öl, Currypaste, Soße",
+       "grams": 50,
+       "kcal": 130,
+       "protein": 2
       },
       {
        "name": "Grüne Bohnen und Gemüse",
-       "grams": 30,
-       "kcal": 15,
-       "protein": 1
+       "grams": 100,
+       "kcal": 40,
+       "protein": 2
       }
      ],
      "nutr": {
-      "fat": 18,
-      "carbs": 85,
-      "sugar": 6,
-      "fiber": 5
+      "fat": 30,
+      "carbs": 95,
+      "sugar": 7,
+      "fiber": 6
      },
-     "fb": "Eiweißreich durch das Fleisch, aber der Reis bringt viele Kohlenhydrate. Die Hälfte des Reises weglassen spart gut 130 kcal."
+     "fb": "Eiweißreich durch das Fleisch, aber der Reis bringt viele Kohlenhydrate. Die Hälfte des Reises weglassen spart gut 130 kcal.",
+     "qa": {
+      "note": "575 → 715 kcal nach deinem Hinweis „Rind, eher 700“: Rindfleisch 100 g (220 kcal), Reis 250 g (325 kcal) und Öl mit Currypaste (130 kcal) sind für eine Restaurantportion realistischer.",
+      "at": "2026-12-22T12:45:25.000Z"
+     }
     }
    ],
    "date": "2026-12-22",
-   "updatedAt": "2026-12-22T12:44:33.686Z",
+   "updatedAt": "2026-12-22T12:45:25.615Z",
    "fAt": {
     "phoneSteps": "2026-12-22T12:44:09.839Z",
     "dayType": "2026-12-22T05:20:55.285Z",
