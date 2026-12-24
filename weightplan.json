@@ -11024,18 +11024,18 @@
     {
      "id": "9bh93r54",
      "label": "2 Stück Montenero (Schokoladen-Gebäck)",
-     "kcal": 340,
-     "protein": 5,
+     "kcal": 505,
+     "protein": 8,
      "reqAt": "2026-12-24T18:29:19.252Z",
      "photo": "photo:d805e13f8588c8bc",
-     "at": "2026-12-24T18:38:38.425Z",
+     "at": "2026-12-24T18:39:30.350Z",
      "seen": "2 Stück Montenero (Foto, dichter Schokoladen-Kuchen mit Puderzucker). Geschätzt je Stück ca. 45 g, Mittelwert wie bei dichtem Schokoladenkuchen (ca. 380 kcal je 100 g).",
      "parts": [
       {
-       "name": "Montenero 2 x 45 g",
-       "grams": 90,
-       "kcal": 340,
-       "protein": 5
+       "name": "Montenero 2 x 60 g (Schokoladen-Mandel-Kuchen)",
+       "grams": 120,
+       "kcal": 505,
+       "protein": 8
       }
      ],
      "nutr": {
@@ -11044,11 +11044,16 @@
       "sugar": 28,
       "fiber": 2
      },
-     "fb": "Süß und fettreich. Zu einem Kaffee passt ein Stück gut, zwei Stück und dazu Asti liegen aber schnell über dem Ziel."
+     "fb": "Süß und fettreich. Zu einem Kaffee passt ein Stück gut, zwei Stück und dazu Asti liegen aber schnell über dem Ziel.",
+     "qa": {
+      "note": "340 → 505 kcal: Das Stück auf dem Foto wirkt größer als 45 g, ich rechne 60 g je Stück bei ca. 420 kcal/100 g (Montenero mit Mandeln und Butter).",
+      "q": "Wie viel wog ein Stück ungefähr?",
+      "at": "2026-12-24T18:39:30.000Z"
+     }
     }
    ],
    "date": "2026-12-24",
-   "updatedAt": "2026-12-24T18:38:38.425Z",
+   "updatedAt": "2026-12-24T18:39:30.350Z",
    "fAt": {
     "phoneSteps": "2026-12-24T18:38:23.082Z",
     "dayType": "2026-12-24T09:00:42.336Z",
