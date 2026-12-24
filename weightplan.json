@@ -11024,17 +11024,17 @@
     {
      "id": "9bh93r54",
      "label": "2 Stück Montenero (Schokoladen-Gebäck)",
-     "kcal": 505,
+     "kcal": 410,
      "protein": 8,
      "reqAt": "2026-12-24T18:29:19.252Z",
      "photo": "photo:d805e13f8588c8bc",
-     "at": "2026-12-24T18:39:30.350Z",
+     "at": "2026-12-24T18:50:56.376Z",
      "seen": "2 Stück Montenero (Foto, dichter Schokoladen-Kuchen mit Puderzucker). Geschätzt je Stück ca. 45 g, Mittelwert wie bei dichtem Schokoladenkuchen (ca. 380 kcal je 100 g).",
      "parts": [
       {
-       "name": "Montenero 2 x 60 g (Schokoladen-Mandel-Kuchen)",
-       "grams": 120,
-       "kcal": 505,
+       "name": "Montenero 2 x 55 g (Panettone mit Schokoladenteig)",
+       "grams": 110,
+       "kcal": 410,
        "protein": 8
       }
      ],
@@ -11046,14 +11046,13 @@
      },
      "fb": "Süß und fettreich. Zu einem Kaffee passt ein Stück gut, zwei Stück und dazu Asti liegen aber schnell über dem Ziel.",
      "qa": {
-      "note": "340 → 505 kcal: Das Stück auf dem Foto wirkt größer als 45 g, ich rechne 60 g je Stück bei ca. 420 kcal/100 g (Montenero mit Mandeln und Butter).",
-      "q": "Wie viel wog ein Stück ungefähr?",
-      "at": "2026-12-24T18:39:30.000Z"
+      "note": "505 → 410 kcal nach deinem Hinweis „praktisch Panettone mit Schokoladenteig“: Panettone ist luftiger Hefeteig mit ca. 370 kcal/100 g, bei 2 Stück à 55 g sind das etwa 410 kcal (vorher dichter Schokokuchen mit 420 kcal/100 g).",
+      "at": "2026-12-24T18:50:56.000Z"
      }
     }
    ],
    "date": "2026-12-24",
-   "updatedAt": "2026-12-24T18:39:30.350Z",
+   "updatedAt": "2026-12-24T18:50:56.376Z",
    "fAt": {
     "phoneSteps": "2026-12-24T18:38:23.082Z",
     "dayType": "2026-12-24T09:00:42.336Z",
