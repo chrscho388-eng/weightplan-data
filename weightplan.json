@@ -10893,11 +10893,11 @@
     {
      "id": "emiijyr0",
      "label": "Thai Moo Krata (Hot Pot mit Grillplatte), ca. 1/3 gegessen",
-     "kcal": 1010,
-     "protein": 53,
+     "kcal": 1346,
+     "protein": 65,
      "reqAt": "2026-12-24T17:47:15.171Z",
      "photo": "photo:67af3dd2070f3f1e",
-     "at": "2026-12-24T17:48:04.621Z",
+     "at": "2026-12-24T17:49:49.205Z",
      "seen": "Thai Moo Krata mit Shrimps, Schweinebauch, Nudeln, Gemüse, Fischbällchen, Teokbokki und Surimi, dazu Erdnuss-Kokos- und Sesamsoße. Laut Angabe ca. 1/3 der Einlagen gegessen, Schwein ca. 1/4, Soßen unter 1/3 (normale Portion). Mittelwerte.",
      "parts": [
       {
@@ -10947,15 +10947,37 @@
        "grams": 60,
        "kcal": 180,
        "protein": 5
+      },
+      {
+       "name": "Schweinenacken/Hack mariniert (ca. 50 g)",
+       "grams": 50,
+       "kcal": 140,
+       "protein": 9
+      },
+      {
+       "name": "Fett vom Grill (zerlassenes Schweinefett, Öl)",
+       "grams": 15,
+       "kcal": 135,
+       "protein": 0
+      },
+      {
+       "name": "Brühe (Suppe mit Fett und Einlagen, ca. 250 ml)",
+       "grams": 250,
+       "kcal": 60,
+       "protein": 3
       }
      ],
      "nutr": {
-      "fat": 40,
+      "fat": 60,
       "carbs": 95,
       "sugar": 12,
       "fiber": 6
      },
-     "fb": "Ein gutes Abendessen mit viel Eiweiß aus Schwein und Meeresfrüchten. Die Soßen und das Schweinefett machen es fettreich, deshalb heute den Rest eher leicht halten."
+     "fb": "Ein gutes Abendessen mit viel Eiweiß aus Schwein und Meeresfrüchten. Die Soßen und das Schweinefett machen es fettreich, deshalb heute den Rest eher leicht halten.",
+     "qa": {
+      "note": "1010 → 1346 kcal nach deinem Hinweis „das müssen mehr kcal gewesen sein“: ergänzt habe ich ein zweites Schweinefleisch (mariniert, 140 kcal), das Fett vom Grill, das Gemüse und Nudeln aufnehmen (135 kcal), und die Brühe (60 kcal). Schweinebauch, Meeresfrüchte, Nudeln, Tteokbokki und Soßen waren schon gerechnet.",
+      "at": "2026-12-24T17:49:49.000Z"
+     }
     },
     {
      "id": "wq9xhfom",
@@ -11007,7 +11029,7 @@
     }
    ],
    "date": "2026-12-24",
-   "updatedAt": "2026-12-24T17:48:29.646Z",
+   "updatedAt": "2026-12-24T17:49:49.205Z",
    "fAt": {
     "phoneSteps": "2026-12-24T17:39:29.095Z",
     "dayType": "2026-12-24T09:00:42.336Z",
