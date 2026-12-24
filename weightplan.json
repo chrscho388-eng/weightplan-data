@@ -10858,33 +10858,37 @@
     },
     {
      "id": "e5drp55v",
-     "label": "Matcha Latte",
-     "kcal": 150,
-     "protein": 7,
+     "label": "Matcha Latte (wenig Milch, wie Cappuccino)",
+     "kcal": 100,
+     "protein": 4,
      "reqAt": "2026-12-24T12:42:49.043Z",
-     "at": "2026-12-24T17:08:52.062Z",
-     "seen": "1 Matcha Latte (Angabe), Milch ca. 200 ml mit Matcha-Pulver, Mittelwert.",
+     "at": "2026-12-24T17:48:29.646Z",
+     "seen": "1 Matcha Latte mit wenig Milch, eher wie ein Cappuccino (Chris).",
      "parts": [
       {
-       "name": "Milch 200 ml (1,5 %)",
-       "grams": 200,
-       "kcal": 94,
-       "protein": 7
+       "name": "Milch 120 ml (1,5 %)",
+       "grams": 120,
+       "kcal": 56,
+       "protein": 4
       },
       {
        "name": "Matcha-Pulver und Süße",
        "grams": 5,
-       "kcal": 56,
+       "kcal": 44,
        "protein": 0
       }
      ],
      "nutr": {
-      "fat": 4,
-      "carbs": 14,
-      "sugar": 13,
+      "fat": 2,
+      "carbs": 9,
+      "sugar": 8,
       "fiber": 0
      },
-     "fb": "Ein milder Snack mit Eiweiß aus der Milch. Ohne Zucker bleibt er klein, mit Sirup wird er schnell mehr."
+     "fb": "Ein milder Snack mit Eiweiß aus der Milch. Ohne Zucker bleibt er klein, mit Sirup wird er schnell mehr.",
+     "qa": {
+      "note": "150 → 100 kcal nach deinem Hinweis „wenig Milch, eher wie Cappuccino“: ca. 120 ml Milch statt 200 ml, dazu Matcha und etwas Süße (4 g Eiweiß).",
+      "at": "2026-12-24T17:48:29.000Z"
+     }
     },
     {
      "id": "emiijyr0",
@@ -11003,7 +11007,7 @@
     }
    ],
    "date": "2026-12-24",
-   "updatedAt": "2026-12-24T17:48:04.621Z",
+   "updatedAt": "2026-12-24T17:48:29.646Z",
    "fAt": {
     "phoneSteps": "2026-12-24T17:39:29.095Z",
     "dayType": "2026-12-24T09:00:42.336Z",
