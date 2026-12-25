@@ -8534,17 +8534,17 @@
     {
      "id": "417u18g4",
      "label": "Moo Krata mit Tofu (ohne Schweinebauch-Scheiben)",
-     "kcal": 899,
-     "protein": 59,
+     "kcal": 1013,
+     "protein": 71,
      "reqAt": "2026-12-25T18:35:30.010Z",
-     "at": "2026-12-25T18:36:03.125Z",
+     "at": "2026-12-25T18:36:38.508Z",
      "seen": "Moo Krata wie gestern, diesmal mit Tofu statt der Schweinefleischscheiben. Gleiche Einlagen und Soßen wie am 24.12. (Mittelwerte, ca. 1/3 gegessen).",
      "parts": [
       {
-       "name": "Tofu (ca. 150 g)",
+       "name": "Tofu (ca. 150 g, Chris' Tofu 156 kcal/16 g je 100 g)",
        "grams": 150,
-       "kcal": 120,
-       "protein": 12
+       "kcal": 234,
+       "protein": 24
       },
       {
        "name": "Schweinenacken/Hack mariniert (ca. 50 g)",
@@ -8607,11 +8607,15 @@
       "sugar": 12,
       "fiber": 6
      },
-     "fb": "Mit Tofu ist die Portion leichter als gestern, das Eiweiß bleibt bei knapp 60 g. Die Soßen machen es trotzdem fettreich, deshalb den Rest des Abends eher leicht halten."
+     "fb": "Mit Tofu ist die Portion leichter als gestern, das Eiweiß bleibt bei knapp 60 g. Die Soßen machen es trotzdem fettreich, deshalb den Rest des Abends eher leicht halten.",
+     "qa": {
+      "note": "Tofu auf deine Werte gesetzt: 150 g × 156 kcal/16 g je 100 g = 234 kcal/24 g (vorher 120/12). Gesamt 899 → 1013 kcal, Eiweiß 59 → 71 g.",
+      "at": "2026-12-25T18:36:38.000Z"
+     }
     }
    ],
    "date": "2026-12-25",
-   "updatedAt": "2026-12-25T18:36:03.125Z",
+   "updatedAt": "2026-12-25T18:36:38.508Z",
    "fAt": {
     "phoneSteps": "2026-12-25T18:35:08.526Z",
     "dayType": "2026-12-25T07:31:42.533Z",
