@@ -1,6 +1,6 @@
 {
  "app": "weightplan",
- "updatedAt": "2026-12-25T11:02:06.480Z",
+ "updatedAt": "2026-12-25T12:08:57.334Z",
  "docs": {
   "profile/days/2026-11-14": {
    "dayType": "WE",
@@ -8455,17 +8455,31 @@
     },
     {
      "id": "4a882mtj",
-     "label": "80g montenero wie gestern",
-     "kcal": 0,
-     "protein": 0,
-     "pending": true,
+     "label": "80 g Montenero (Panettone mit Schokoteig)",
+     "kcal": 296,
+     "protein": 6,
      "reqAt": "2026-12-25T11:02:05.213Z",
-     "request": "80g montenero wie gestern",
-     "at": "2026-12-25T11:02:05.213Z"
+     "at": "2026-12-25T12:08:57.334Z",
+     "seen": "80 g Montenero (Angabe, wie gestern). Mittelwert wie bei gestern: Panettone mit Schokoteig ca. 370 kcal je 100 g, 8 g Eiweiß je 110 g.",
+     "parts": [
+      {
+       "name": "Montenero (Panettone mit Schokoteig)",
+       "grams": 80,
+       "kcal": 296,
+       "protein": 6
+      }
+     ],
+     "nutr": {
+      "fat": 12,
+      "carbs": 40,
+      "sugar": 20,
+      "fiber": 2
+     },
+     "fb": "Süß und fettreich. Ein kleines Stück zum Kaffee ist im Rahmen, mehr davon wird es schnell zu viel."
     }
    ],
    "date": "2026-12-25",
-   "updatedAt": "2026-12-25T11:02:05.213Z",
+   "updatedAt": "2026-12-25T12:08:57.334Z",
    "fAt": {
     "phoneSteps": "2026-12-25T11:01:55.031Z",
     "dayType": "2026-12-25T07:31:42.533Z"
