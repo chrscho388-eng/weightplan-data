@@ -6043,7 +6043,7 @@
     }
    ],
    "date": "2026-12-22",
-   "updatedAt": "2026-12-28T18:13:44.111Z",
+   "updatedAt": "2026-12-28T18:13:55.094Z",
    "fAt": {
     "phoneSteps": "2026-12-22T23:31:00.392Z",
     "dayType": "2026-12-22T05:20:55.285Z",
@@ -6052,10 +6052,10 @@
     "dayReport": "2026-12-22T23:31:06.818Z",
     "event": "2026-12-22T23:31:14.444Z",
     "reviewRequested": "2026-12-28T18:13:44.111Z",
-    "review": "2026-12-28T18:13:44.111Z"
+    "review": "2026-12-28T18:13:55.094Z"
    },
    "review": {
-    "summary": "Die Woche vom 22. bis 28. Dezember liegt im Schnitt bei rund 2.830 kcal pro Tag und 103 g Eiweiß. Das Kalorienziel von 2.000 kcal wurde an fast allen Tagen deutlich überschritten, am stärksten am 22. Dezember mit 4.883 kcal und am 26. Dezember mit 3.823 kcal. Der 28. Dezember läuft noch, der Wert dieses Tages ist daher vorläufig.",
+    "summary": "Die Woche vom 22. bis 28. Dezember liegt im Schnitt bei rund 2.850 kcal pro Tag und 103 g Eiweiß. Das Kalorienziel von 2.000 kcal wurde an fast allen Tagen deutlich überschritten, am stärksten am 22. Dezember mit 4.883 kcal und am 26. Dezember mit 3.823 kcal. Der 28. Dezember läuft noch, der Wert dieses Tages ist daher vorläufig.",
     "good": [
      "Das Eiweiß lag im Schnitt bei rund 103 g und kam an mehreren Tagen nahe an die 120 g.",
      "Der Tag 28. Dezember hat mit Kebap und Wurst schon gut Eiweiß."
