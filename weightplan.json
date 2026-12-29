@@ -12900,13 +12900,13 @@
      "kcal": 216,
      "protein": 1,
      "reqAt": "2026-12-28T18:12:37.045Z",
-     "at": "2026-12-28T19:11:07.708Z",
-     "seen": "250 ml Bier (Angabe). Mittelwert wie die anderen Biere: 215 kcal je halbem Liter.",
+     "at": "2026-12-29T12:22:15.417Z",
+     "seen": "500 ml Bier (Angabe von Chris, Menge verdoppelt von 250 ml). Mittelwert: 215 kcal je halbem Liter.",
      "parts": [
       {
-       "name": "Bier 250 ml",
-       "grams": 250,
-       "kcal": 108,
+       "name": "Bier 500 ml",
+       "grams": 500,
+       "kcal": 216,
        "protein": 1
       }
      ],
@@ -12916,11 +12916,12 @@
       "sugar": 0,
       "fiber": 0
      },
-     "edited": true
+     "edited": true,
+     "fb": "Ein halber Liter am Abend. Für den Rest des Tages nur noch Wasser oder ungesüßten Tee."
     }
    ],
    "date": "2026-12-28",
-   "updatedAt": "2026-12-29T12:09:02.982Z",
+   "updatedAt": "2026-12-29T12:22:15.417Z",
    "fAt": {
     "phoneSteps": "2026-12-29T11:00:40.446Z",
     "dayType": "2026-12-28T00:39:25.931Z",
