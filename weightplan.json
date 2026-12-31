@@ -5730,7 +5730,7 @@
      "kcal": 834,
      "protein": 42,
      "reqAt": "2026-12-31T22:17:05.446Z",
-     "at": "2026-12-31T22:26:44.870Z",
+     "at": "2026-12-31T22:27:25.440Z",
      "seen": "3 Pulled-Beef-Slider mit Coleslaw und BBQ-Soße (Korrektur laut Angabe: kleine Burger, so groß wie Slider). Mittelwert je Slider: Brioche 35 g (115 kcal, 3,5 g), Pulled Beef mit Soße 50 g (100 kcal, 10 g), Coleslaw 20 g (45 kcal, 0,5 g), BBQ-Soße 10 g (18 kcal, 0 g) = 278 kcal, 14 g Eiweiß.",
      "parts": [
       {
@@ -5766,8 +5766,8 @@
      },
      "fb": "Drei kleine Slider sind eine überschaubare Portion mit gutem Eiweiß vom Pulled Beef. Für den Rest des Tages nur noch leicht essen.",
      "qa": {
-      "note": "Pulled Beef ist durch Fett und Soße eher 200 statt 150 kcal je 100 g, Coleslaw mit Mayo ca. 225 kcal je 100 g. Je Burger ca. 585 kcal, 31 g Eiweiß; 3 Burger = 1755 kcal, 93 g (vorher 1.440/66).",
-      "at": "2026-12-31T21:09:46.000Z"
+      "note": "Slider statt Burger (je ca. 278 kcal, 14 g Eiweiß): Brioche 35 g, Pulled Beef mit Soße 50 g à 200 kcal/100 g, Coleslaw 20 g, BBQ 10 g. 3 Slider = 834 kcal, 42 g. Werte geprüft, passen.",
+      "at": "2026-12-31T22:27:25.000Z"
      }
     },
     {
@@ -5796,7 +5796,7 @@
     }
    ],
    "date": "2026-12-31",
-   "updatedAt": "2026-12-31T22:26:44.870Z",
+   "updatedAt": "2026-12-31T22:27:25.440Z",
    "fAt": {
     "phoneSteps": "2026-12-31T20:32:50.982Z",
     "dayType": "2026-12-31T10:00:04.486Z",
