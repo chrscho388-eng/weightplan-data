@@ -5699,16 +5699,16 @@
     {
      "id": "eo16v5qd",
      "label": "3 Desperado Bier (je 0,33 l)",
-     "kcal": 450,
+     "kcal": 653,
      "protein": 4,
      "reqAt": "2026-12-31T20:50:06.511Z",
-     "at": "2026-12-31T21:09:05.420Z",
+     "at": "2026-12-31T21:09:46.079Z",
      "seen": "3 Desperado Bier (Angabe; zuerst 2, dann auf 3 ergänzt). Mittelwert: 150 kcal und 1,3 g Eiweiß je 0,33-l-Flasche.",
      "parts": [
       {
        "name": "Desperado Bier 0,33 l",
        "grams": 990,
-       "kcal": 450,
+       "kcal": 653,
        "protein": 4
       }
      ],
@@ -5718,15 +5718,19 @@
       "sugar": 3,
       "fiber": 0
      },
-     "fb": "Drei Bier an einem Abend ergeben viele Kalorien ohne Eiweiß. Für den Rest des Tages nur noch Wasser."
+     "fb": "Drei Bier an einem Abend ergeben viele Kalorien ohne Eiweiß. Für den Rest des Tages nur noch Wasser.",
+     "qa": {
+      "note": "Desperados hat ca. 66 kcal je 100 ml, also ca. 218 kcal je 0,33-l-Flasche (nicht 150). 3 Flaschen = 653 kcal (vorher 450, wie am 08.12. korrigiert).",
+      "at": "2026-12-31T21:09:46.000Z"
+     }
     },
     {
      "id": "syoxhf16",
      "label": "3 Pulled-Beef-Brioche-Burger mit Coleslaw und BBQ-Soße",
-     "kcal": 1440,
-     "protein": 66,
+     "kcal": 1755,
+     "protein": 93,
      "reqAt": "2026-12-31T19:11:25.264Z",
-     "at": "2026-12-31T21:09:05.420Z",
+     "at": "2026-12-31T21:09:46.079Z",
      "seen": "3 Pulled-Beef-Brioche-Burger mit Coleslaw und BBQ-Soße (Angabe). Mittelwert je Burger: Brioche 80 g (260 kcal, 8 g), Pulled Beef 100 g (150 kcal, 20 g), Coleslaw 40 g (50 kcal, 1 g), BBQ-Soße 20 g (35 kcal, 0 g) = 480 kcal, 22 g Eiweiß.",
      "parts": [
       {
@@ -5736,15 +5740,15 @@
        "protein": 24
       },
       {
-       "name": "Pulled Beef 3 × 100 g",
+       "name": "Pulled Beef mit Soße 3 × 100 g (ca. 200 kcal je 100 g)",
        "grams": 300,
-       "kcal": 450,
-       "protein": 60
+       "kcal": 600,
+       "protein": 66
       },
       {
-       "name": "Coleslaw 3 × 40 g",
+       "name": "Coleslaw (mit Mayo) 3 × 40 g",
        "grams": 120,
-       "kcal": 150,
+       "kcal": 270,
        "protein": 3
       },
       {
@@ -5760,11 +5764,15 @@
       "sugar": 25,
       "fiber": 8
      },
-     "fb": "Ein großer Anteil des Tagesbudgets, aber viel Eiweiß vom Pulled Beef. Für den Rest des Tages nur noch leicht essen und viel Wasser trinken."
+     "fb": "Ein großer Anteil des Tagesbudgets, aber viel Eiweiß vom Pulled Beef. Für den Rest des Tages nur noch leicht essen und viel Wasser trinken.",
+     "qa": {
+      "note": "Pulled Beef ist durch Fett und Soße eher 200 statt 150 kcal je 100 g, Coleslaw mit Mayo ca. 225 kcal je 100 g. Je Burger ca. 585 kcal, 31 g Eiweiß; 3 Burger = 1755 kcal, 93 g (vorher 1.440/66).",
+      "at": "2026-12-31T21:09:46.000Z"
+     }
     }
    ],
    "date": "2026-12-31",
-   "updatedAt": "2026-12-31T21:09:05.420Z",
+   "updatedAt": "2026-12-31T21:09:46.079Z",
    "fAt": {
     "phoneSteps": "2026-12-31T20:32:50.982Z",
     "dayType": "2026-12-31T10:00:04.486Z",
