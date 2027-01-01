@@ -1,6 +1,6 @@
 {
  "app": "weightplan",
- "updatedAt": "2027-01-01T00:22:38.359Z",
+ "updatedAt": "2027-01-01T08:09:00.414Z",
  "docs": {
   "profile/days/2026-11-14": {
    "dayType": "WE",
@@ -5663,7 +5663,6 @@
    },
    "flatSteps": null,
    "inclineSteps": 10000,
-   "dayReportRequested": true,
    "meals": [
     {
      "id": "coffee",
@@ -5826,14 +5825,20 @@
     }
    ],
    "date": "2026-12-31",
-   "updatedAt": "2027-01-01T00:54:20.862Z",
+   "updatedAt": "2027-01-01T08:09:00.414Z",
    "fAt": {
     "phoneSteps": "2027-01-01T00:21:19.175Z",
     "dayType": "2026-12-31T10:00:04.486Z",
     "steps": "2026-12-31T12:30:59.286Z",
     "flatSteps": "2026-12-31T12:30:59.286Z",
     "inclineSteps": "2026-12-31T12:30:59.286Z",
-    "dayReportRequested": "2027-01-01T00:21:19.204Z"
+    "dayReportRequested": "2027-01-01T08:09:00.414Z",
+    "dayReport": "2027-01-01T08:09:00.414Z"
+   },
+   "dayReport": {
+    "summary": "Silvester endet bei 2.247 kcal und 63 g Eiweiß. Das liegt deutlich über dem Kalorienziel von 2.000 kcal. Den größten Anteil hatten die drei Pulled-Beef-Slider mit 834 kcal und 42 g Eiweiß, danach die drei Desperados mit 535 kcal. Dazu kamen Bowle mit 480 kcal für vier Gläser und der Joghurt mit Honig mit 303 kcal. Das Eiweiß liegt weit unter den 120 g.",
+    "tip": "Für morgen mit einer eiweißreichen Mahlzeit früh starten, zum Beispiel mit Skyr oder Eiern, und abends leicht essen. Bier und Bowle bei Festen auf ein Glas begrenzen.",
+    "at": "2027-01-01T08:09:00.414Z"
    }
   },
   "profile/days/2026-12-17": {
