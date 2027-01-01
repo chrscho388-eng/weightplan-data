@@ -13098,35 +13098,35 @@
     {
      "id": "v1s1rcm7",
      "label": "Bian-Bian-Nudeln mit Tofu und Gemüse (ca. 375 g)",
-     "kcal": 520,
+     "kcal": 645,
      "protein": 22,
      "reqAt": "2027-01-01T16:22:39.031Z",
      "photo": "photo:b7dff9e5e39790b0",
-     "at": "2027-01-01T16:31:12.084Z",
+     "at": "2027-01-01T16:31:50.496Z",
      "seen": "Bian-Bian-Nudeln mit Tofu und Gemüse in einer Pappschale, ca. 350 bis 400 g (Angabe). Mittelwert: Nudeln gekocht 150 g (200 kcal, 7 g), Tofu 80 g (125 kcal, 13 g, nach Chris 156 kcal und 16 g je 100 g), Gemüse 100 g (40 kcal, 2 g), Öl und Sauce 2 EL (155 kcal, 0 g).",
      "parts": [
       {
        "name": "Bian-Bian-Nudeln gekocht",
        "grams": 150,
-       "kcal": 200,
+       "kcal": 210,
        "protein": 7
       },
       {
-       "name": "Tofu",
+       "name": "Tofu (Chris: 156 kcal/16 g je 100 g)",
        "grams": 80,
        "kcal": 125,
        "protein": 13
       },
       {
-       "name": "Gemüse",
+       "name": "Gemüse (Pak Choi, Karotte, Kohl)",
        "grams": 100,
-       "kcal": 40,
+       "kcal": 50,
        "protein": 2
       },
       {
-       "name": "Öl und Sauce",
+       "name": "Wok-Öl und Sauce (ca. 2 EL Öl + Sojasauce)",
        "grams": 30,
-       "kcal": 155,
+       "kcal": 260,
        "protein": 0
       }
      ],
@@ -13136,11 +13136,15 @@
       "sugar": 8,
       "fiber": 6
      },
-     "fb": "Ein ausgewogenes Essen mit gutem Eiweiß vom Tofu. Das Öl und die Sauce bringen den Großteil des Fetts. Für den Rest des Tages eine leichte Mahlzeit mit Eiweiß einplanen."
+     "fb": "Ein ausgewogenes Essen mit gutem Eiweiß vom Tofu. Das Öl und die Sauce bringen den Großteil des Fetts. Für den Rest des Tages eine leichte Mahlzeit mit Eiweiß einplanen.",
+     "qa": {
+      "note": "Foto: volle, glänzende Wok-Schale. Öl und Sauce beim Mitnehmen/Restaurant höher angesetzt: 2 EL Öl (ca. 240) + Sauce = 260 statt 155 kcal. Gesamt 520 → 645 kcal, Eiweiß 22 g gleich.",
+      "at": "2027-01-01T16:31:50.000Z"
+     }
     }
    ],
    "date": "2027-01-01",
-   "updatedAt": "2027-01-01T16:31:12.084Z",
+   "updatedAt": "2027-01-01T16:31:50.496Z",
    "fAt": {
     "phoneSteps": "2027-01-01T16:21:32.646Z",
     "dayType": "2027-01-01T00:21:19.176Z"
